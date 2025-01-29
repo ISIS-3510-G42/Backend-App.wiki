@@ -11,12 +11,56 @@ Welcome to the Backend-App wiki!
 * 
 * 
 
+***
+
 
 ### Interview Template Proposals
 
 #### ([Jaime Torres](https://github.com/mews6): )
 - - Food waste in Bogotá [Interview_Proposal.pdf](https://github.com/user-attachments/files/18592829/Interview_Proposal.pdf)
 #### ([Nicolas Camargo](https://github.com/ncamargop): )
-- - Food waste in Bogotá [interview moviles.pdf](https://github.com/user-attachments/files/18593863/interview.moviles.pdf)
+- - University gastronomic offer [interview moviles.pdf](https://github.com/user-attachments/files/18593863/interview.moviles.pdf)
+
+
+***
+
+### Interview summary 
+
+Esto es el audio del grupo..
+
+
+***
+
+### Transcripts of each interview
+
+#### ([Nicolas Camargo](https://github.com/ncamargop): )
+- - University gastronomic offer [Interview Audio.mp4](https://github.com/user-attachments/assets/83284799-dad0-484f-8be2-3b2112b227f9)
+
+
+
+
+
+***
+
+### Situations
+
+#### Gastronomic offer in Bogota - Nicolas Camargo
+
+| Situation | What?                                                                 | How?                                                                 | Why?                                                                 | Who?                                                                 |
+|-----------|-----------------------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------|
+| 1         | The customer is waiting in line to order or get a seat at a restaurant | She is stressed because the line is too long and she doesn’t know if she’s going to get to class late | The restaurant is well known, it has slow service for the amount of people that go there, and there are some friend groups occupying more space | Female, 21 years old, student of chemistry at the University of the Andes, and she has a heavy backpack and her chemistry tools |
+| 2         | Poor gastronomic offer, nothing convinces the customer as she always eats at the same places      | She feels disappointed and frustrated because none of the options appeal to her taste or dietary preferences | The restaurant lacks variety, quality, or innovative dishes, and the menu doesn’t cater to her needs or expectations | Female, 21 years old, student of chemistry at the University of the Andes, who is health-conscious and prefers fresh, flavorful meals |
+| 3         | The customer doesn’t have enough money (as a university student) to eat a good meal | She feels anxious and limited, opting for cheaper, less satisfying options or skipping meals altogether | University life is expensive, and her budget is tight because of her lifestyle | Female, 21 years old, student of chemistry at the University of the Andes, who is managing a tight budget and prioritizing academic expenses over food |
+| 4         | A group of friends (multiple customers) want to eat together but can’t decide on a single restaurant that satisfies their taste or has enough space | They feel frustrated and indecisive, spending too much time debating and potentially giving up on eating together | Different preferences, dietary restrictions, and limited seating options at popular restaurants make it hard to agree on a place | A group of university students, including the female chemistry student, with diverse tastes and schedules, trying to coordinate a meal together |
+
+
+***
+
+### Journey maps
+
+
+
+
+
 
 
