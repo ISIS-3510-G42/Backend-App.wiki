@@ -22,7 +22,7 @@ Welcome to the Backend-App wiki!
 - - University gastronomic offer [interview moviles.pdf](https://github.com/user-attachments/files/18593863/interview.moviles.pdf)
 #### ([Milton Mesa](https://github.com/mamesam1): )
 - - Public services payment in Colombia [Interview Proposal 3.pdf](https://github.com/user-attachments/files/18596152/Interview.Proposal.3.pdf)
-#### ([John Serratp](https://github.com/JohnSuarez20): )
+#### ([John Serrato](https://github.com/JohnSuarez20): )
 - - Clothes Bogotá [InterviewStructure_j.serratos.pdf](https://github.com/user-attachments/files/18596403/InterviewStructure_j.serratos.pdf)
 
 
