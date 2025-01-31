@@ -44,9 +44,17 @@ Welcome to the Backend-App wiki!
 
 [Key Points Recycling Interview](https://github.com/user-attachments/assets/afb8103f-596f-4b65-b4f8-ef2b78d06503)
 
+#### ([Jaime Torres](https://github.com/mews6): )
+- - Food Waste in Bogota 
+
+https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
+
+
+
 ***
 
 ### Transcripts of each interview
+
 
 #### ([Nicolas Camargo](https://github.com/ncamargop): )
 - - University gastronomic offer [Interview Audio.mp4](https://github.com/user-attachments/assets/83284799-dad0-484f-8be2-3b2112b227f9)
