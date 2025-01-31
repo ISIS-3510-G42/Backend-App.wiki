@@ -53,6 +53,15 @@ Esto es el audio del grupo..
 
 ### Situations
 
+#### Food waste in Bogotá - Jaime Torres
+
+| Situation | What?                                                              | How?                                                                                                            | Why?                                                                                                                                                                                   | Who?                                                      |
+|-----------|--------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| 1         | A consumer is trying to obtain discounts  in baked goods, such as  | Scouting around different online marketplaces  and depending on                                                 | Because saving money is increasingly important given our current economic circumstances                                                                                                | Early 20s, college student                                |
+| 2         | The owner of a bakery is trying to get rid of old inventory        | he is trying to sell the older  bread at a slight discount                                                      | Having constantly fresh inventory is generally good for business, but this also comes with the expectation of either selling fast or throwing out older bread, selling it for cheaper  | Business owner, mid 40s, has to upkeep his bakery himself |
+| 3         | A consumer is not satisfied with the prices of local bakeries      | While browsing for bread to buy, all of the prices seem way too high, and the product is out of reach  for them | Cost of manufacture keeps rising, and this ends up  affecting the end consumer                                                                                                         | Early 20s, college student                                |
+| 4         | The owner of a bakery has to throw away                            | He has to throw away the bread made that morning,  as a total loss.                                             | Nobody bought it, and now it's too old to be sold at all                                                                                                                               | Business owner, mid 40s                                   |
+
 #### Gastronomic offer in Bogota - Nicolas Camargo
 
 | Situation | What?                                                                 | How?                                                                 | Why?                                                                 | Who?                                                                 |
