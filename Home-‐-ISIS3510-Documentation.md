@@ -113,6 +113,11 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 
 ### Journey maps
 
+#### Journey Map for Reuse and Recycling Use in Uniandes
+
+**Journey Map**
+
+[JourneyMap.pdf](https://github.com/user-attachments/files/18627050/JourneyMap1.pdf)
 
 
 ***
