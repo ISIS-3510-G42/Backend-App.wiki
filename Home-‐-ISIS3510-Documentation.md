@@ -119,6 +119,9 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 
 ### Brainstorming process
 
+- Se realizó un proceso de Brainstorming y los resultados quedaron consignados en el siguiente MIRO como artefacto.
+
+[Brainstorming](https://miro.com/welcomeonboard/WWxJd1pORTJoVjhrMWRycGczekxCbFY2cTQ1dUdxNVpBcmNGMnUyQjZKWlFzcm1TZE0wZzArOGNibTJkSGQ0ZGNsb2xsTGJvODNnZXEwWkxiR3N0R1IySVIyWFBvQTJVSUdRS0k5ZkFkU2IxVXNMU0tlQ3JpcnUvNlFEUEJxSHJQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=293087329298)
 
 
 ***
