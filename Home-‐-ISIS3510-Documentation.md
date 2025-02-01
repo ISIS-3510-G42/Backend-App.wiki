@@ -53,7 +53,7 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 
 ***
 
-### Transcripts of each interview
+### Audios/Transcripts of each interview
 
 
 #### ([Nicolas Camargo](https://github.com/ncamargop): )
