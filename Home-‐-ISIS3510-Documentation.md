@@ -115,6 +115,18 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 
 
 
+***
+
+### Brainstorming process
+
+
+
+***
+
+### Video of the solution prototype
+
+
+
 
 
 
