@@ -4,9 +4,9 @@ Welcome to the Backend-App wiki!
 
 ## Micro-Sprint 2
 
-### The 4 selected problems
+### The 5 selected problems
 
-* Food waster in Bogota
+* Food Waste in Bogota
 * University gastronomic offer
 * Recyclable and reusable materials at the university
 * Public services payment in Colombia
@@ -66,7 +66,9 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 - - University gastronomic offer [Interview Audio](https://github.com/user-attachments/assets/616a721d-cd68-4ca7-8ac1-4324ea1c9192)
 
 
+#### ([Jaime Torres](https://github.com/mews6): )
 
+- - Food Waste in Bogota [interview.pdf](https://github.com/user-attachments/files/18627318/interview.pdf)
 
 
 
