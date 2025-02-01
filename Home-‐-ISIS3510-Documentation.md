@@ -100,6 +100,15 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 | 4         | A student acknowledges incentive-based recycling but is personally driven by altruism          | They’re aware that some programs reward participants with discounts or gift cards, yet they continue to recycle out of a desire to help rather than to earn discounts or incentives| The student believes recycling and reusing should be done because it’s socially responsible, not because they get something in return                                           |  Undergraduate student who recycles because it aligns with personal values and internal beliefs         |
 
 
+#### Clothes Bogota (Reused) - Daniel Reales
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | The person has clothes in perfect condition that she no longer uses | She feels frustrated because she doesn’t know where to sell or donate them | There is no clear information or accessible platforms to connect with people interested in second-hand clothes | Female, young adult, environmentally conscious, looking to declutter her wardrobe |
+| 2 | The person wants to give her clothes a second life but lacks a direct connection with potential buyers or recipients | She feels unmotivated because it seems like too much effort to find interested people | The process of selling or donating clothes is time-consuming and inefficient without proper channels | Female, young adult, with limited time and no access to an easy solution for this issue |
+| 3 | The person is aware that keeping unused clothes generates unnecessary waste | She feels guilty knowing these clothes could be useful to others | The lack of an easy, sustainable solution makes it difficult to act on this awareness | Female, environmentally aware, wants to contribute positively but needs a simple way to do so |
+| 4 | The person is open to using an app that facilitates the process of selling or donating clothes | She feels hopeful about the possibility of connecting with people easily | The idea of having a platform dedicated to this need sounds practical and convenient | Female, tech-savvy, willing to try new solutions if they simplify her daily life |
+
+
 ***
 
 ### Journey maps
