@@ -133,6 +133,7 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 
 ### Video of the solution prototype
 
+We made the video explaining a low fidelity prototype (sketch) and uploaded it to youtube here: https://youtu.be/SYZU2SS_-3s
 
 
 
