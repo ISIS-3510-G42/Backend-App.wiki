@@ -131,6 +131,16 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 | 4         | Most available menus focus on fast food.                    | Healthier options are either scarce or expensive.                                    | The food industry prioritizes fast, convenient options over nutritious, budget-friendly alternatives. | Health-conscious students looking for affordable healthy options. |
 
 
+#### Bill Payment Situations - Milton Mesa
+
+| Situation | What?                                                                 | How?                                                                                        | Why?                                                                                                           | Who?                                           |
+| --------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| 1         | The individual receives three separate bills each month.              | The bills are from Empresa de Acueducto de Bogotá (water), Codensa (electricity), and Gas Natural Fenosa (cooking gas). | The setup involves managing multiple payment processes and deadlines for different services, creating complexity in bill management. | A person managing multiple utility bills monthly. |
+| 2         | The individual pays bills at different places.                         | They pay the water bill at a bank, the electricity bill at a supermarket, and the gas bill online. | Different payment locations and platforms are required, making the process less efficient and time-consuming.       | A person who must visit different locations to pay bills. |
+| 3         | The individual uses different payment methods for each bill.          | The person uses a debit card for most bills and occasionally pays the gas bill in cash.      | Different payment preferences or limitations from service providers influence the choice of payment methods.       | A person who prefers using a debit card but occasionally pays in cash. |
+| 4         | The individual spends different amounts of time on bill payments.     | It takes 30 minutes to drive for the water and electricity bills, while the gas bill is paid online. | Physical payments for water and electricity take time away from personal or family activities, creating inconvenience. | A person who finds time spent on bill payments inconvenient. |
+
+
 
 ***
 
