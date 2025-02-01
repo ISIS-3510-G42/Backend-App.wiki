@@ -100,7 +100,7 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 | 4         | A student acknowledges incentive-based recycling but is personally driven by altruism          | They’re aware that some programs reward participants with discounts or gift cards, yet they continue to recycle out of a desire to help rather than to earn discounts or incentives| The student believes recycling and reusing should be done because it’s socially responsible, not because they get something in return                                           |  Undergraduate student who recycles because it aligns with personal values and internal beliefs         |
 
 
-#### Clothes Bogota (Reused) - Daniel Reales
+#### Clothes Bogota (Reused) - John Serrato
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
 | 1 | The person has clothes in perfect condition that she no longer uses | She feels frustrated because she doesn’t know where to sell or donate them | There is no clear information or accessible platforms to connect with people interested in second-hand clothes | Female, young adult, environmentally conscious, looking to declutter her wardrobe |
