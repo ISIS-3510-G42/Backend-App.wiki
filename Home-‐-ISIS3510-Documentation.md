@@ -62,6 +62,11 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 #### ([Daniel Reales](https://github.com/danielreales00): )
 - - Recyclable and reusable materials at the university [Interview Audio](https://github.com/user-attachments/assets/1e0f1a15-2ec9-438f-8332-bd3243ce7469)
 
+#### ([Franklin Fernandez](https://github.com/FranklinSRomero): )
+- - University gastronomic offer [Interview Audio](https://github.com/user-attachments/assets/616a721d-cd68-4ca7-8ac1-4324ea1c9192)
+
+
+
 
 
 
