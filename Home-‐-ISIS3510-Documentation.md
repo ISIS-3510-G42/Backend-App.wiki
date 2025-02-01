@@ -68,7 +68,7 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 
 #### ([Jaime Torres](https://github.com/mews6): )
 
-- - Food Waste in Bogota [interview.pdf](https://github.com/user-attachments/files/18627318/interview.pdf)
+- - Food Waste in Bogota [interview.pdf](https://github.com/user-attachments/files/18627322/interview-2.pdf)
 
 
 
