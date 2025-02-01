@@ -147,15 +147,10 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 ### Journey maps
 
 #### Journey Map for Reuse and Recycling Use in Uniandes
-
-
 [JourneyMap.pdf](https://github.com/user-attachments/files/18627050/JourneyMap1.pdf)
 
 #### Journey Map for Clothes
 [JourneyMap-Clothes](https://github.com/user-attachments/assets/45e93de5-a4fe-45ad-9297-4360e72874bc)
-
-[PDF Clothes](https://github.com/user-attachments/files/18627547/Doodle.Sketch.Customer.Journey.Map.Brainstorm.pdf)
-
 
 
 ***
