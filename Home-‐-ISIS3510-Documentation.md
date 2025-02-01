@@ -109,6 +109,17 @@ https://github.com/user-attachments/assets/fca20ee4-9c2c-47a7-8dfb-19cceda5791d
 | 4 | The person is open to using an app that facilitates the process of selling or donating clothes | She feels hopeful about the possibility of connecting with people easily | The idea of having a platform dedicated to this need sounds practical and convenient | Female, tech-savvy, willing to try new solutions if they simplify her daily life |
 
 
+#### Gastronomic offer in Bogota - Franklin fernandez 
+
+| Situation | What?                                                       | How?                                                                                 | Why?                                                                                                  | Who?                                                              |
+| --------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| 1         | They search for food near the university.                   | They use social media or ask friends but often fail to find budget-friendly options. | Prices have increased, and students have limited budgets.                                             | Undergraduate students with tight budgets.                        |
+| 2         | They prefer indoor spaces with a quiet atmosphere.          | They look for cafes or restaurants, but many are either crowded or noisy.            | They want to enjoy their meals without distractions or large crowds.                                  | Students looking for quiet places to eat and study.               |
+| 3         | There is no platform with updated food options and pricing. | Students manually search on social media or ask others.                              | There is no efficient system to access this information.                                              | University students who frequently eat out.                       |
+| 4         | Most available menus focus on fast food.                    | Healthier options are either scarce or expensive.                                    | The food industry prioritizes fast, convenient options over nutritious, budget-friendly alternatives. | Health-conscious students looking for affordable healthy options. |
+
+
+
 ***
 
 ### Journey maps
