@@ -1,6 +1,13 @@
 # 1. Explanation and evidence of brainstorming process
 
-...
+With the problem chosen by the team through voting, we used the online platform "Miro" to consolidate in a board all of our ideas of solutions for the problem in our context. Each member of the team contributed to the brainstorming process by adding post-its as solutions we could do, including donations, features for a possible app, physical stores, etc. As seen in class, we didnt think the ideas too much and just added all we could come up with. The brainstorming process resulted like this:
+![Brainstorming Process](https://github.com/user-attachments/assets/113613f8-5fac-40a4-a04a-cd6724c4ce7b)
+
+After that, we made a first sketch of a possible idea of an app that could include most of the features that we as a team described in the post-its, however, some of them were not added yet:
+
+<img src="https://github.com/user-attachments/assets/48969704-1bd8-4f0a-9037-6a9b19e66086" width="500">
+
+
 
 # 2. Decision process on the idea
 
