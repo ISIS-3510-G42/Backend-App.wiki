@@ -1,6 +1,16 @@
 # 1. Explanation and evidence of brainstorming process
 
-With the problem chosen by the team through voting, we used the online platform "Miro" to consolidate in a board all of our ideas of solutions for the problem in our context. Each member of the team contributed to the brainstorming process by adding post-its as solutions we could do, including donations, features for a possible app, physical stores, etc. As seen in class, we didnt think the ideas too much and just added all we could come up with. The brainstorming process resulted like this:
+With the problem chosen by the team through voting, we used the online platform "Miro" to consolidate in a board all of our ideas of solutions for the problem in our context. Each member of the team contributed to the brainstorming process by adding post-its as solutions we could do, including donations, features for a possible app, physical stores, etc. As seen in class, we didnt think the ideas too much and just added all we could come up with. Some of the ideas we could come up with were mostly focused on how to give easy to use, trustable, and user oriented features like:
+* Exchange of clothes system between users.
+* Rating system for vendors.
+* Multiple payment methods.
+* Alliance with delivery companies.
+* Rewards and discounts for donating in donation campaigns.
+* Integrated chat for negotation of exchanges.
+* Section for short videos of the clothes (like tiktok).
+* And some others that are included below.
+ 
+The brainstorming process resulted like this:
 
 ![Brainstorming Process](https://github.com/user-attachments/assets/113613f8-5fac-40a4-a04a-cd6724c4ce7b)
 
