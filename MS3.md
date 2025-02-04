@@ -31,6 +31,7 @@ Nicolas Camargo:
 <img src="https://github.com/user-attachments/assets/70f1ce2f-150c-4e61-b138-041e39ea01f3" width="600">
 
 Daniel Reales:
+
 <img width="682" alt="Screenshot 2025-02-04 at 5 08 39 PM" src="https://github.com/user-attachments/assets/64ed979a-25dc-4a6a-98c4-3927519438cd" />
 
 ...
