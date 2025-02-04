@@ -28,7 +28,7 @@ After that, we made a first sketch of a possible idea of an app that could inclu
 
 Nicolas Camargo:
 
-<img src="https://github.com/user-attachments/assets/5972b24d-0d80-4d93-804d-56ab01ccb901" width="600">
+<img src="https://github.com/user-attachments/assets/70f1ce2f-150c-4e61-b138-041e39ea01f3" width="600">
 
 ...
 
