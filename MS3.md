@@ -32,7 +32,8 @@ Nicolas Camargo:
 
 Daniel Reales:
 
-<img width="682" alt="Screenshot 2025-02-04 at 5 08 39 PM" src="https://github.com/user-attachments/assets/64ed979a-25dc-4a6a-98c4-3927519438cd" />
+<img width="677" alt="Screenshot 2025-02-05 at 12 10 57 PM" src="https://github.com/user-attachments/assets/be7d4c61-c278-4058-bc47-f2429f36966b" />
+
 
 ...
 
