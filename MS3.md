@@ -34,6 +34,10 @@ Daniel Reales:
 
 <img width="677" alt="Screenshot 2025-02-05 at 12 10 57 PM" src="https://github.com/user-attachments/assets/be7d4c61-c278-4058-bc47-f2429f36966b" />
 
+Jaime Torres:
+
+![Screen Shot 2025-02-06 at 1 20 39 PM](https://github.com/user-attachments/assets/0269c384-7d93-424c-b226-9bcc35db7725)
+
 
 ...
 
