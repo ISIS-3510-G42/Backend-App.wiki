@@ -47,6 +47,11 @@ Jaime Torres:
 
 ![User Persona 1](https://github.com/user-attachments/assets/b0387271-5241-4c6a-9731-20a77ec82d5b)
 
+## 4.2 User Persona 2: Fernanda - Potential buyer of used clothing
+
+![persona2 drawio](https://github.com/user-attachments/assets/389f5363-0760-4a4b-9916-af5786466add)
+
+
 ...
 
 # 5. Solution description 
