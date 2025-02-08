@@ -38,6 +38,10 @@ Jaime Torres:
 
 ![Screen Shot 2025-02-06 at 1 20 39 PM](https://github.com/user-attachments/assets/0269c384-7d93-424c-b226-9bcc35db7725)
 
+Franklin Fernandez:
+
+![Captura de pantalla 2025-02-07 201420](https://github.com/user-attachments/assets/ed209003-4567-4554-84ed-58bae71c98c0)
+
 
 ...
 
