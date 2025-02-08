@@ -22,7 +22,8 @@ After that, we made a first sketch of a possible idea of an app that could inclu
 
 # 2. Decision process on the idea
 
-...
+At the end of last sprint, we already had a few ideas that were relatively viable and could be expanded. This, in turn, made it so that for this sprint, 
+our work was mostly deciding on which was the idea we had more faith in. We discussed the possibilities, pros and cons of the proposals and afterwards, voted for what idea we decided was best. As it comes, we believed on the idea of a very expandable clothing marketplace over the rest of possible businesses because it was probably the most directly viable commercially as a solution for a problem that could be solved through a phone. E-commerce sites such as Shein seem to demonstrate viability on the concept in the realm of fast fashion, and we believe there is a hole in the market for the adquisition of higher-end clothes to those of such competitors at similar prices, given how the used market works in Colombia specifically.
 
 # 3. Empathy maps
 
@@ -67,9 +68,6 @@ Franklin Fernandez:
 
 
 
-
-...
-
 # 5. Solution description 
 
-...
+Our solution is an expandable, mostly independently-ran marketplace for clothing items that allows for the capacity of both purchase and trading, that can work on a customer-to-customer or business-to-customer fashion. We expect for our solution to be able to congregate mulltiple players in the used clothes market through assimilation of several competing businesses, much like Rappi did on the restaurant front, allowing us to become a one-stop-shop for recycled and used clothing in the colombian market.
