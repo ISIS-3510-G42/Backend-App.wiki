@@ -1,1 +1,3 @@
-Vuelve al Root de la Wiki [AQUI!](https://github.com/ISIS-3510-G42/Backend-App/wiki)
+enlaces hacia:
+ - [directorio de la Wiki](https://github.com/ISIS-3510-G42/Backend-App/wiki)
+ - [Home Principal](https://github.com/ISIS-3510-G42/Backend-App/wiki/Home-%E2%80%90-ISIS3510-Documentation)
