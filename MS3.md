@@ -43,6 +43,9 @@ Franklin Fernandez:
 ![Captura de pantalla 2025-02-07 201420](https://github.com/user-attachments/assets/ed209003-4567-4554-84ed-58bae71c98c0)
 
 
+![Empathy map Template 2 2025-02-08_01-34-00](https://github.com/user-attachments/assets/c13df296-4518-4650-927a-ad8d34bf72a1)
+
+
 ...
 
 # 4. Personas
