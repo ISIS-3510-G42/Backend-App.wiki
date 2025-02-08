@@ -62,6 +62,11 @@ Franklin Fernandez:
 
 ![persona2 drawio](https://github.com/user-attachments/assets/389f5363-0760-4a4b-9916-af5786466add)
 
+## 4.3 User Persona 3: Paul - Donator for children
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/3888b207-8b8a-497c-be87-0ab88cd72f47)
+
+
+
 
 ...
 
