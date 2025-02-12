@@ -7,11 +7,18 @@ Our proposed solution is still in working, but the principal idea is a marketpla
 
 # 2. Analytic Persona
 
-
+(Usuario potencial de los insights. Un usuario que podria obtener beneficios de saber que puede producir el analytics engine. NO CONSUME DIRECTAMENTE LA APP pero si el motor de analitica, los datos, etc.)
 
 # 3. Our 12 PAS (Problems-Alternative-Solutions)
+1. Nicolas Camargo
+* Problem: "I need to get rid of used clothes because i received new clothes for christmas, but i dont have much time to post on different social media photos of the clothes, negotiate and to sell them eventually"
+* Alternative: "I throw some of the used clothes into my apartments deposit, and give some to family members"
+* Solution: A centralized app in which i can just post a video of my clothes, a fixed price, and if someone is interested he/she will buy them, someone will pick them up at my house, and i dont have to lose time in different platforms nor negotiating.
 
-
+2. Nicolas Camargo
+* Problem: "I want to buy some brand new shoes, but they are too expensive to buy them new and original"
+* Alternative: "I can try to go to search for them in different social media to see if someone is selling the shoes i want for less price, or maybe go to a physical market to buy them, but they cloud be fake"
+* Solution: A marketplace app in which i can search for the shoes, hopefully someone is selling them, if not i can get a notification when a similar or the same shoe i was looking for is posted, so i can buy it instantly and for less price as they are used.
 
 # 4. Context Canvas
 
