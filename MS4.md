@@ -27,7 +27,8 @@ Our proposed solution is still in working, but the principal idea is a marketpla
 # 5. Our 10 business questions
 
 ## Type 1 (1)
-
+Which feature of section (feature) of our app has the highest latency or loading time? 
+- This is type one question because its related to performance and stability.
 
 ## Type 2 (4)
 
