@@ -31,7 +31,8 @@ Which feature of section (feature) of our app has the highest latency or loading
 - This is type one question because its related to performance and stability.
 
 ## Type 2 (4)
-
+How often the user completes an exchange of clothes through chat with other user?
+- This is a type 2 question because its oriented to analyze the completed exchanges by a users, to analyze if the feature is well implemented or needs changes.
 
 ## Type 3 (3)
 
