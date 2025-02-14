@@ -7,7 +7,9 @@ Our proposed solution is still in working, but the principal idea is a marketpla
 
 # 2. Analytic Persona
 
-(Usuario potencial de los insights. Un usuario que podria obtener beneficios de saber que puede producir el analytics engine. NO CONSUME DIRECTAMENTE LA APP pero si el motor de analitica, los datos, etc. Ver diapo 6)
+<img src="https://github.com/user-attachments/assets/9d4739a3-3d99-40f9-9a99-2bf063751514" alt="analitics persona drawio" width="800" height="800">
+
+
 
 # 3. Our 12 PAS (Problems-Alternative-Solutions)
 1. Nicolas Camargo
