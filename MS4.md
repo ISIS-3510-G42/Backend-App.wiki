@@ -30,7 +30,10 @@ Our proposed solution is still in working, but the principal idea is a marketpla
 
 ## Type 1 (1)
 Which feature of section (feature) of our app has the highest latency or loading time? 
-- This is type one question because its related to performance and stability.
+- This is a type one question because its related to performance and stability.
+
+Which devices are most commonly used by our current userbase? 
+- This is a type one question because it allows us to set a benchmarking goals, related to the environment our mobile app will be realistically running on.
 
 ## Type 2 (4)
 How often the user completes an exchange of clothes through chat with other user?
