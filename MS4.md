@@ -22,6 +22,42 @@ Our proposed solution is still in working, but the principal idea is a marketpla
 * Alternative: "I can try to go to search for them in different social media to see if someone is selling the shoes i want for less price, or maybe go to a physical market to buy them, but they cloud be fake"
 * Solution: A marketplace app in which i can search for the shoes, hopefully someone is selling them, if not i can get a notification when a similar or the same shoe i was looking for is posted, so i can buy it instantly and for less price as they are used.
 
+3. Franklin Fernández
+- Problem: "I want to donate some clothes, but I don't know which organizations accept them, and I don’t have time to take them there."
+- Alternative: "I store them at home, but they take up space, and I never end up donating them."
+- Solution: A feature in the app that connects me with local NGOs that accept used clothes and provide home pickup services.
+
+4. Franklin Fernández
+ - Problem: "I want to buy high-quality clothes, but I don’t trust random sellers on social media."
+ - Alternative: "I buy new clothes, even though they are more expensive, because I don’t want to risk getting scammed."
+ - Solution: A marketplace app with user ratings, secure payment methods, and an authenticity verification system.
+ 
+5. Franklin Fernández
+ - Problem: "I have clothes I no longer use, but I want to exchange them instead of selling them."
+ - Alternative: "I try to arrange exchanges with friends, but it’s hard to find someone with the same style and size."
+ - Solution: A swap feature in the app where users can list clothes they want to exchange and find matching items.
+ 
+6. Franklin Fernández
+ - Problem: "I want to sell my clothes, but I don't know how to price them."
+ - Alternative: "I list them at random prices, but they either don’t sell or I feel like I’m losing money."
+ - Solution: A pricing recommendation feature that suggests competitive prices based on similar listings.
+ 
+7. Franklin Fernandez
+ - Problem: "I don’t want to spend money on clothes, but I still want new outfits."
+ - Alternative: "I borrow clothes from my friends, but we don’t always have the same style or size."
+ - Solution: A community-based lending feature where users can temporarily exchange clothing items.
+
+8. Franklin Fernandez
+ - Problem: "I don’t want to buy clothes that don’t fit me well."
+ - Alternative: "I check size charts, but every brand has different measurements, making it confusing."
+ - Solution: An AI-powered sizing guide that suggests the best fit based on previous purchases and body measurements.
+
+9. Franklin Fernandez
+ - Problem: "I want to buy second-hand clothes, but I need to try them on before purchasing."
+ - Alternative: "I avoid buying online and go to thrift stores, but their inventory is limited."
+ - Solution: A feature that allows local meetups in safe locations for trying clothes before buying.
+
+
 # 4. Context Canvas
 
 
