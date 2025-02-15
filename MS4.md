@@ -63,6 +63,7 @@ Where are our users located currently?
 ## Type 5 (1)
 
 How personal is "too personal"?
+
 -This is a type 5 question because it combines types 2 and 4, and the questions therein. Reccomendation algorithms and adspace tends to have some level of personalization to them, and given how much our app interacts with user data, it can bring us a lot of benedits. However, this is a fairly unknown app with a small development team that has no real social bearing for most users, and as such, using too much information could make a prospective user think of this app as an invader of their privacy. We should be able to thread that line as well as we possibly can
 
 What features do our users actually want us to give them?
