@@ -59,6 +59,7 @@ Our proposed solution is still in working, but the principal idea is a marketpla
 
 
 # 4. Context Canvas
+![ContextCanvasClothes](https://github.com/user-attachments/assets/40cffd24-cb82-4436-940f-1b5fd61b77a9)
 
 
 
