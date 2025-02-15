@@ -57,6 +57,20 @@ Our proposed solution is still in working, but the principal idea is a marketpla
  - Alternative: "I avoid buying online and go to thrift stores, but their inventory is limited."
  - Solution: A feature that allows local meetups in safe locations for trying clothes before buying.
 
+10. Jaime Torres
+ - Problem: "I want to find a specific article of clothing, but i can't remember specific names."
+ - Alternative: Wandering aimlessly through different articles.
+ - Solution: a tagging system potent enough to filter clothes reliably and precisely.
+
+11. Jaime Torres
+ - Problem: "I don't know how to check if a brand is sustainable or not."
+ - Alternative: Manual Research.
+ - Solution: a specific form to see details like country of manufacture or materials in a user-friendly way
+
+12. Jaime Torres
+ - Problem: "I am overwhelmed by choice when i buy things"
+ - Alternative: To try and just deal with it, or avoid purchasing overall
+ - Solution: A filter system to reduce choice based on individual preferences
 
 # 4. Context Canvas
 ![ContextCanvasClothes](https://github.com/user-attachments/assets/40cffd24-cb82-4436-940f-1b5fd61b77a9)
