@@ -39,13 +39,34 @@ Which devices are most commonly used by our current userbase?
 How often the user completes an exchange of clothes through chat with other user?
 - This is a type 2 question because its oriented to analyze the completed exchanges by a users, to analyze if the feature is well implemented or needs changes.
 
+How granular you want your control over what clothes you see to be?
+- This is a type 2 question because of the way reccomendation systems (or what is coloquially known as "the algorithm") are integrated in modern-day apps, both hyper-algorithmic (TikTok, Instagram Reels) and hypo-algorithmic (Discord, Slack, AO3) solutions exist, and both can thrive. Given this, knowing how aggresive our reccomendations are is important for the sake of keeping a healthy userbase
+
+
 ## Type 3 (3)
 
+What sort of monetization is deemed acceptable to our userbase?
+- This is a type 3 question because features like advertisement and otherwise data monetization tend to be integrated in UI/UX design at this point in mobile applications, a bad strategy can tank your application and make your users genuinely hate you.
+
+Why use an app specifically for clothing instead of a broader app that can commerce in multiple things? (eBay, Mercadolibre)
+- Given our position in the market as of now, we have to think about how we intentionally limited our offer to clothing. There must exist a point for our users to be able to prefer us over ecommerce sites that can deal in multiple markets, and therefore we should be making our value proposition increasingly different from somewhere that is less specialized, but that still deals in clothing.
 
 ## Type 4 (1)
 
+What data do we intend to collect?
+- For our platform, we must remember that data will be paramount much as it is in other mobile apps. However, this does not mean that we need every data source imaginable to operate, nor that we could do so without incurring in unnecesary noise. Given this, the nature of data we expect and need should be understood by our team, and that makes this a type 4 question.
+
+Where are our users located currently?
+- This is a type 4 question because geolocation data is not only available, it is practically mandatory for us to be able to tailor the experience of our users on regards of what sort of clothing they need, an audience in Bogotá will most likely dress quite differently from an audience we have in Barranquilla, or one that we could have internationally (for an extreme example, Alaska). We need that data to make better choices in what our users see.
+
 
 ## Type 5 (1)
+
+How personal is "too personal"?
+-This is a type 5 question because it combines types 2 and 4, and the questions therein. Reccomendation algorithms and adspace tends to have some level of personalization to them, and given how much our app interacts with user data, it can bring us a lot of benedits. However, this is a fairly unknown app with a small development team that has no real social bearing for most users, and as such, using too much information could make a prospective user think of this app as an invader of their privacy. We should be able to thread that line as well as we possibly can
+
+What features do our users actually want us to give them?
+- This is an intentionally broad question that mostly encroaches on type 1/2 territory. And the reason we want to ask about this, is that all efforts that are wasted on useless features, are efforts that could have been directed elsewhere. If it doesn't improve the user experience in some sense, we can't justify developing it unless we have a really good reason elsewhere.
 
 
 # 6. VD Map
