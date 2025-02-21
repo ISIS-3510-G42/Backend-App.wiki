@@ -178,8 +178,8 @@ _or_
 _Template 2: (precondition), (need), (expected outcome). (*interaction)_
 
 _Examples:_
-1. _I want to identify objects in my gallery, so I can send photos of my dog to my son without going over all the photos. (Clicking the screen)_
-2. _Given that I previously saved my preferences, I want to identify the safest path for my trip, so I can get home by bike (Using voice commands)_ "
+A. _I want to identify objects in my gallery, so I can send photos of my dog to my son without going over all the photos. (Clicking the screen)_
+B. _Given that I previously saved my preferences, I want to identify the safest path for my trip, so I can get home by bike (Using voice commands)_ "
 
 
 1. Given that I am searching for a new jacket for myself, I want to be able to search the brands I like, and compare between different second-hand options, so i can have a stylish new piece of clothing spending less than in a fast fashion store. (Using search filters)
