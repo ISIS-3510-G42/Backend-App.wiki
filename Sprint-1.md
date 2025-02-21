@@ -169,9 +169,39 @@ What features do our users actually want us to give them?
 
 # 8. Our 12 FS Functional Scenarios
 
+" _Podemos usar esto para los FS: _
 
+_Template 1: (need), (expected outcome). (*interaction)_
+
+_or_
+
+_Template 2: (precondition), (need), (expected outcome). (*interaction)_
+
+_Examples:_
+1. _I want to identify objects in my gallery, so I can send photos of my dog to my son without going over all the photos. (Clicking the screen)_
+2. _Given that I previously saved my preferences, I want to identify the safest path for my trip, so I can get home by bike (Using voice commands)_ "
+
+
+1. Given that I am searching for a new jacket for myself, I want to be able to search the brands I like, and compare between different second-hand options, so i can have a stylish new piece of clothing spending less than in a fast fashion store. (Using search filters)
+
+2. I want to easily find a piece of clothing I have been looking for everywhere using my voice, as I normally have my hands ocuppied and I tend to multi-task a lot, but the search needs to be fast. (Using searching voice commands)
+
+3. Given that I have already sold to a lot of users before in the app, I want to have a rating based on my previous interactions in the platform, so that when I post again clothes to sell, I will sell them faster because people trust in me. (Using the rating system and post filters)
 
 # 9. Our 12 QS Quality Scenarios
+
+// Recuerden que toca usar el TEMPLATE DEL LIBRO 
+_"Quality scenarios should be described from a potential race condition: what if the phone is running out of memory? what if the luminosity is very low? what if a lot of data is pushed to the server? what if the user is blind? what if...? Your scenarios must cover all the quality attributes related to your app (i.e., accessibility, usability, performance, eventual connectivity, resilience, availability, scalability, security, internationalization, GUI responsiveness, etc.)."_
+
+
+1. Poor lighting when the user is posting a photo
+<img src="https://github.com/user-attachments/assets/cc89a4a8-3084-46fc-a303-2081129f8737" width="600">
+
+2. Low internet connection or No internet when paying 
+<img src="https://github.com/user-attachments/assets/54908f38-1919-4fa7-9847-88afbadc0bc8" width="600">
+
+3. User with color blindness searching and filtering
+<img src= "https://github.com/user-attachments/assets/da3ae68d-232b-4575-a8d8-706f06c7d211" width="600">
 
 
 
