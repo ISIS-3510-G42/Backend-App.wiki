@@ -164,6 +164,7 @@ Franklin Fernandez:
 - This is an intentionally broad question that mostly encroaches on type 1/2 territory. And the reason we want to ask about this, is that all efforts that are wasted on useless features, are efforts that could have been directed elsewhere. If it doesn't improve the user experience in some sense, we can't justify developing it unless we have a really good reason elsewhere.
 
 # 7. VD Map (With our 14 business questions)
+![VD Sprint 1](https://github.com/user-attachments/assets/2c5e6c16-ff70-49c1-a81a-bf080e8470bf)
 
 
 
