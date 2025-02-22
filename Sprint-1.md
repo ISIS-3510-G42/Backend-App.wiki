@@ -211,30 +211,39 @@ _"Quality scenarios should be described from a potential race condition: what if
 <img src= "https://github.com/user-attachments/assets/da3ae68d-232b-4575-a8d8-706f06c7d211" width="600">
 
 4. Scalability during hight traffic
+
 ![image](https://github.com/user-attachments/assets/17c46de6-f583-47b7-ba1a-1130e09c0801)
 
 5. User account data privacy
+
 ![image](https://github.com/user-attachments/assets/623a55d7-61a3-4132-b76a-9fa1632b0bbe)
 
 6. Smooth payment integration
+
 ![image](https://github.com/user-attachments/assets/d1c17173-400e-4c9b-bff0-0c1ab4362268)
 
 7. In-app recommendations accuracy
+
 ![image](https://github.com/user-attachments/assets/d0de5b6b-9b7f-427a-8996-8e6d503fb953)
 
 8. Low battery and connectivity mode
+
 ![image](https://github.com/user-attachments/assets/53464302-5716-4801-85df-9a3657b787f0)
 
 9. Unexpected server downtime
+
 ![image](https://github.com/user-attachments/assets/8a8dcc07-4891-4066-90ca-9b7cd7c81ccb)
 
 10. International user support
+
 ![image](https://github.com/user-attachments/assets/300c0e31-ac5f-498d-be3c-dab34119cfa8)
 
 11. Product listing verification
+
 ![image](https://github.com/user-attachments/assets/296cb988-eda1-4703-97a8-c530667fea1d)
 
 12. Real-time customer support response
+
 ![image](https://github.com/user-attachments/assets/2d503647-134a-4193-90f6-c473e51c75dc)
 
 
