@@ -170,19 +170,6 @@ Franklin Fernandez:
 
 # 8. Our 12 FS Functional Scenarios
 
-" _Podemos usar esto para los FS: _
-
-_Template 1: (need), (expected outcome). (*interaction)_
-
-_or_
-
-_Template 2: (precondition), (need), (expected outcome). (*interaction)_
-
-_Examples:_
-A. _I want to identify objects in my gallery, so I can send photos of my dog to my son without going over all the photos. (Clicking the screen)_
-B. _Given that I previously saved my preferences, I want to identify the safest path for my trip, so I can get home by bike (Using voice commands)_ "
-
-
 1. Given that I am searching for a new jacket for myself, I want to be able to search the brands I like, and compare between different second-hand options, so i can have a stylish new piece of clothing spending less than in a fast fashion store. (Using search filters)
 
 2. I want to easily find a piece of clothing I have been looking for everywhere using my voice, as I normally have my hands ocuppied and I tend to multi-task a lot, but the search needs to be fast. (Using searching voice commands)
