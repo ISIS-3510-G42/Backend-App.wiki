@@ -117,54 +117,51 @@ Franklin Fernandez:
 # 6. Our 14 business questions 
 
 ## Type 1 (2 questions)
-Which feature of section (feature) of our app has the highest latency or loading time? 
+1) Which feature of section (feature) of our app has the highest latency or loading time? 
 - This is a type one question because its related to performance and stability.
 
-Which devices are most commonly used by our current userbase? 
+2) Which devices are most commonly used by our current userbase? 
 - This is a type one question because it allows us to set a benchmarking goals, related to the environment our mobile app will be realistically running on.
 
 ## Type 2 (4 questions) 
-How often the user completes an exchange of clothes through chat with other user?
+1) How often the user completes an exchange of clothes through chat with other user?
 - This is a type 2 question because its oriented to analyze the completed exchanges by a users, to analyze if the feature is well implemented or needs changes.
 
-How granular you want your control over what clothes you see to be?
+2) How granular you want your control over what clothes you see to be?
 - This is a type 2 question because of the way reccomendation systems (or what is coloquially known as "the algorithm") are integrated in modern-day apps, both hyper-algorithmic (TikTok, Instagram Reels) and hypo-algorithmic (Discord, Slack, AO3) solutions exist, and both can thrive. Given this, knowing how aggresive our reccomendations are is important for the sake of keeping a healthy userbase
 
-What's the difference in frequency between the times a user buys clothes, sells clothes or exchanges them with another user?
+3) What's the difference in frequency between the times a user buys clothes, sells clothes or exchanges them with another user?
 - This is a type 2 question because it helps us determine what's more common, buying, selling or exchanging clothes, in order to direct computational resources to the most important features. 
 
-How much user information do you want to make available to users in a sale or exchange of clothes?
+4) How much user information do you want to make available to users in a sale or exchange of clothes?
 - This is a type 2 question because it is directly related to in-app user experience, and helps us determine the amount of personal information that is gonna support a transaction, as well as the delivery or pick up of the clothing items. 
 
 ## Type 3 (4 questions) 
-What sort of monetization is deemed acceptable to our userbase?
+1) What sort of monetization is deemed acceptable to our userbase?
 - This is a type 3 question because features like advertisement and otherwise data monetization tend to be integrated in UI/UX design at this point in mobile applications, a bad strategy can tank your application and make your users genuinely hate you.
 
-Why use an app specifically for clothing instead of a broader app that can commerce in multiple things? (eBay, Mercadolibre)
+2) Why use an app specifically for clothing instead of a broader app that can commerce in multiple things? (eBay, Mercadolibre)
 - Given our position in the market as of now, we have to think about how we intentionally limited our offer to clothing. There must exist a point for our users to be able to prefer us over e-commerce sites that can deal in multiple markets, and therefore we should be making our value proposition increasingly different from somewhere that is less specialized, but that still deals in clothing.
 
-What's the increased value of this app over online websites that also offer exchange of clothes?
+3) What's the increased value of this app over online websites that also offer exchange of clothes?
 - Those websites are usually in charge of local businesses or stores that have this business model, however with our app we intend to offer the benefits of a native experience for the users which improves functionality and performance, multiple intelligent features like recommendations and GPS location, direct access to API's and third part apps like Camera, Google Maps and WhatsApp, as well as a unified place where multiple stores can offer their services. 
 
-How can we build partnerships with fashion influencers, brands, stores, or environmental organizations to enhance our credibility and customer reach?
+4) How can we build partnerships with fashion influencers, brands, stores, or environmental organizations to enhance our credibility and customer reach?
 - This is a type 3 question because it is focused on positioning the business via strategic thinking and future planning, the idea is to position the business in a good place, where we can have partnerships with multiple allies in the fashion industry, in order to have a reliable reputation and a good customer base.
 
 ## Type 4 (2 questions)
-What data do we intend to collect?
+1) What data do we intend to collect?
 - For our platform, we must remember that data will be paramount much as it is in other mobile apps. However, this does not mean that we need every data source imaginable to operate, nor that we could do so without incurring in unnecesary noise. Given this, the nature of data we expect and need should be understood by our team, and that makes this a type 4 question.
 
-Where are our users located currently?
+2) Where are our users located currently?
 - This is a type 4 question because geolocation data is not only available, it is practically mandatory for us to be able to tailor the experience of our users on regards of what sort of clothing they need, an audience in Bogotá will most likely dress quite differently from an audience we have in Barranquilla, or one that we could have internationally (for an extreme example, Alaska). We need that data to make better choices in what our users see.
 
 ## Type 5 (2 questions) 
-How personal is "too personal"?
-
+1) How personal is "too personal"?
 - This is a type 5 question because it combines types 2 and 4, and the questions therein. Reccomendation algorithms and adspace tends to have some level of personalization to them, and given how much our app interacts with user data, it can bring us a lot of benedits. However, this is a fairly unknown app with a small development team that has no real social bearing for most users, and as such, using too much information could make a prospective user think of this app as an invader of their privacy. We should be able to thread that line as well as we possibly can
 
-What features do our users actually want us to give them?
+2) What features do our users actually want us to give them?
 - This is an intentionally broad question that mostly encroaches on type 1/2 territory. And the reason we want to ask about this, is that all efforts that are wasted on useless features, are efforts that could have been directed elsewhere. If it doesn't improve the user experience in some sense, we can't justify developing it unless we have a really good reason elsewhere.
-
-
 
 # 7. VD Map (With our 14 business questions)
 
