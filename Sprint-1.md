@@ -1,25 +1,23 @@
 # 1. Description: Selected problem, Proposed Solution, Revenue Model and Value Proposal
 The problem selected by our group was the one about used clothing in Bogota, in which we as a western country have a real issue with used clothing disposal, and mass production of low quality clothes produced cheaply, as it is harmful for the environment and only benefits big fast fashion companies that sell low quality clothes. As explained in previous deliveries, there are various types of potential users that can benefit from a solution to this problem. On one hand, we have the people that want to sell used clothing and haven't found a good option, but also, there's people that want to donate clothing, there's another sector of people that want to buy used clothes, either to help the fight against fast fashion or just get quality clothes for less money.
 
-Our solution and value proposal is an expandable, mostly independently-ran marketplace for clothing items that allows for the capacity of both purchase and trading, that can work on a customer-to-customer or business-to-customer fashion. We expect for our solution to be able to congregate mulltiple players in the used clothes market through assimilation of several competing businesses, much like Rappi did on the restaurant front, allowing us to become a one-stop-shop for recycled and used clothing in the colombian market. It would allow us to solve our selected problem, as some of the current solutions that we found exist today (like GoTrendier) doesnt really have a lot of value for most users, and are limited in the approach to general public, falling into a niche market. Ofcourse as seen in our validations with empathy maps and personas, we expect to solve this problem in customer oriented way, however, the prototype presented for MS2 is still in progress and we are hoping to add more features or modify the existing ones.
+Our solution and value proposal is an expandable, mostly independently-ran marketplace for clothing items that allows for the capacity of both purchase and trading, that can work on a customer-to-customer or business-to-customer fashion. We expect for our solution to be able to congregate multiple players in the used clothes market through assimilation of several competing businesses, much like Rappi did on the restaurant front, allowing us to become a one-stop-shop for recycled and used clothing in the Colombian market. It would allow us to solve our selected problem, as some of the current solutions that we found exist today (like GoTrendier) doesn't really have a lot of value for most users, and are limited in the approach to general public, falling into a niche market. Of course as seen in our validations with empathy maps and personas, we expect to solve this problem in customer oriented way, however, the prototype presented for MS2 is still in progress and we are hoping to add more features or modify the existing ones.
 
 On that same note, some other features we are studying to include into our app include: The use of the user's device GPS to locate nearby deals, the use of the user's device camera allowing him to post photos and short videos to post the clothes he/she intends to sell, The use of user's device microphone allowing an active voice search for clothes, and finally utilizing the device's camera in combination with a machine learning API to enable virtual clothing try-ons, allowing users to visualize how different outfits would look on them in real-time (this last one is currently under study as the API is on demo on hugging face).
 
-Moreover, our revenue model to ensure growth in the long term given a lot of users in our app, our main income streams come from charging a small fee for each transaction done between users. In detail, for each transaction of piece of clothing sold or traded, we apply a small commission in the app, for both the vendor and the buyer. While this model may not be highly profitable in the short term, as the number of users and transactions made in the app grows, the revenue will also grow accordingly. In addition to this, a possible commercial alliance with delivery companies would benefit us long term, to ahve this service done by a 3-rd party.
-
-
+Moreover, our revenue model to ensure growth in the long term given the expected considerable number of users in our app, our main income streams come from charging a small fee for each transaction done between users. In detail, for each transaction of piece of clothing sold or traded, we apply a small commission in the app, for both the vendor and the buyer. While this model may not be highly profitable in the short term, as the number of users and transactions made in the app grows, the revenue will also grow accordingly. In addition to this, a possible commercial alliance with delivery companies would benefit us long term, to have this delivery service done by a 3rd party organization.
 
 # 2. 12 PAS
 
 1. Nicolas Camargo
-* Problem: "I need to get rid of used clothes because i received new clothes for christmas, but i dont have much time to post on different social media photos of the clothes, negotiate and to sell them eventually"
+* Problem: "I need to get rid of used clothes because I received new clothes for Christmas, but I don't have much time to post on different social media photos of the clothes, to negotiate and sell them eventually"
 * Alternative: "I throw some of the used clothes into my apartments deposit, and give some to family members"
-* Solution: A centralized app in which i can just post a video of my clothes, a fixed price, and if someone is interested he/she will buy them, someone will pick them up at my house, and i dont have to lose time in different platforms nor negotiating.
+* Solution: A centralized app in which i can just post a video of my clothes, a fixed price, and if someone is interested he/she will buy them, someone will pick them up at my house, and I don't have to lose time in different platforms nor negotiating.
 
 2. Nicolas Camargo
 * Problem: "I want to buy some brand new shoes, but they are too expensive to buy them new and original"
-* Alternative: "I can try to go to search for them in different social media to see if someone is selling the shoes i want for less price, or maybe go to a physical market to buy them, but they cloud be fake"
-* Solution: A marketplace app in which i can search for the shoes, hopefully someone is selling them, if not i can get a notification when a similar or the same shoe i was looking for is posted, so i can buy it instantly and for less price as they are used.
+* Alternative: "I can try to go to search for them in different social media to see if someone is selling the shoes I want for less price, or maybe go to a physical market to buy them, but they could be fake"
+* Solution: A marketplace app in which I can search for the shoes, hopefully someone is selling them, if not i can get a notification when a similar or the same shoe i was looking for is posted, so i can buy it instantly and for less price as they are used.
 
 3. Franklin Fernández
 - Problem: "I want to donate some clothes, but I don't know which organizations accept them, and I don’t have time to take them there."
@@ -70,9 +68,6 @@ Moreover, our revenue model to ensure growth in the long term given a lot of use
  - Problem: "I am overwhelmed by choice when i buy things"
  - Alternative: To try and just deal with it, or avoid purchasing overall
  - Solution: A filter system to reduce choice based on individual preferences
-
-
-
 
 
 # 3. Context Canvas
