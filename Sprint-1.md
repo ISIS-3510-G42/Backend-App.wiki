@@ -189,6 +189,25 @@ B. _Given that I previously saved my preferences, I want to identify the safest 
 
 3. Given that I have already sold to a lot of users before in the app, I want to have a rating based on my previous interactions in the platform, so that when I post again clothes to sell, I will sell them faster because people trust in me. (Using the rating system and post filters)
 
+4. Given that I want to donate some clothes, I want to be able to connect with nearby NGOs or donation organizations in the app, so I can program a pick-up service for the items. (Using geo-location services)
+
+5. Given that I have limited time, I want to receive personalized clothing recommendations based on my preferences, so I don’t have to spend too much time browsing. (Using personalized recommendation algorithms)
+
+6. Given that I am unsure about the size of a piece of clothing, I want to be able to see the detailed size table, and get suggestions on the best size for my body, so I can make an informed decision. (Using personalized recommendation algorithms)
+
+7. Given that I have found an item I like, I want to be able to pay for the clothing through various secure payment methods, so I can complete the purchase without worrying about security. (Using secure payment gateways)
+
+8. Given that I want to avoid receiving fake items, I want to see detailed descriptions, user reviews, and verified profiles to ensure authenticity before buying. (Using user verification and item description features)
+
+9. Given that I am at a physical location and I want to buy something near me, I want to be notified when nearby sellers publish items I am interested in, so I can buy locally and avoid shipping costs. (Using notifications)
+
+10. Given that I need to buy clothes for an event, I want to have access to a list of items based on the event type (e.g., wedding, casual) and my preferences, so I can quickly find what I need. (Using filters and recommendations)
+
+11. Given that I’m unsure about how an item will look on me, I want to be able to virtually try it on using augmented reality (AR) features, so I can make sure it fits my body and style before buying. (Using AR and machine learning for virtual try-ons)
+
+12. Given that I want to keep track of my clothing inventory, I want to be able to see a history of my purchases, sales, and exchanges in the app, so I can manage my closet more efficiently. (Using a personal closet history feature)
+
+
 # 9. Our 12 QS Quality Scenarios
 
 // Recuerden que toca usar el TEMPLATE DEL LIBRO 
