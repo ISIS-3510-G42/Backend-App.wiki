@@ -17,3 +17,4 @@ Most of the images in our app will be displayed in the posts (cards), according 
 
 
 ## Navigational patterns
+We will primarily use a modified version of the navigation bar, which is a component of material design 3, to include our different sections in the app, which are: Home (main page of the app), the shopping cart, the chat (for exchanges and trading between users), the profile, etc.
