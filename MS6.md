@@ -16,10 +16,13 @@ This palette will convey to the user the main missions of our start-up (sustaina
 ## Fonts
 Our app will use the Figtree, Roboto and the DM Sans fonts, which are among the favorites for mobile app development and have the same general feeling, very used in google apps for example. These fonts will keep up with the minimalist approach that we are using, as well as match with the earthly feeling that we defined in our color palette.
 * Figtree: 
+
 ![image](https://github.com/user-attachments/assets/98588918-67c4-49ed-bcdc-d0b349c8e983)
 * Roboto:
+
 ![image](https://github.com/user-attachments/assets/b91999fe-20c2-4e58-a26f-8acab2b5302f)
 * DM Sans
+
 ![image](https://github.com/user-attachments/assets/510f57fb-d06c-49ea-9e3d-d333b73d057b)
 
 
