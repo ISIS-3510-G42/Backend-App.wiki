@@ -1,11 +1,17 @@
 # Value proposition
-Our value proposition is to offer a platform for selling and buying second-hand clothing, contributing to a circular fashion economy and sustainability, while offering better prices than fast fashion. Sellers can quickly post their items and attract potential buyers in less time, without having to care about delivery of the items or high comissions. On the other side, buyers have the access to high quality clothes, in all colors and tastes, for less price by searching and trying-on used clothes in our application.
-
+Our value proposition is to offer a platform for selling and buying second-hand clothing, contributing to a circular fashion economy and sustainability, while offering better prices than fast fashion. Sellers can quickly post their items and attract potential buyers in less time, without having to care about delivery of the items or high comissions. On the other side, buyers have the access to high quality clothes, in all colors and tastes, for less price by searching and trying-on used clothes in our application. This solution will be an independently-ran marketplace for clothing, that can work on customer-to-customer or business-to-customer interactions. 
 
 # UI/UX Design 
 ## Color Palette
-Our app will present with a modern and vibrant aesthetic, primarily using tones of: XYZ, XYZ, XYZ. However, it is important to highlight our primary color will be XYZ, because it represents and conveys ...
+Our app will present with a modern and elegant aesthetic, primarily focused on the sustainability and business aspects of our solution. With this in mind we will use the following tones:
 
+Green: represents sustainability, growth, nature, safety, health, harmony.
+Black: represents elegance, professionalism, authority.
+Brown: represents the Earth, resilience, reliance, humility, strength
+
+This palette will convey to the user the main missions of our start-up (sustainability, green fashion, easy business, reliance on our platform) while also transmitting feelings of a aesthetically pleasant user interface, with no bright colors but rather a minimalist and easy-to-the-eyes palette.
+
+![afc5ca09b3dc9056d069b5e82fe8b509](https://github.com/user-attachments/assets/547600e4-c398-4a8c-9e0d-9828df314163)
 
 ## Fonts
 Our app will use the Figtree, Roboto and the DM Sans fonts, which are among the favorites for mobile app development and have the same general feeling, very used in google apps for example.
