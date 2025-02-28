@@ -30,6 +30,7 @@ Our app will use the Figtree, Roboto and the DM Sans fonts, which are among the 
 Most of the images in our app will be displayed in the posts (cards), according to the pictures the users post of their clothes. Other than that, the icons used will be mostly come from the Material Design 3 toolbox and components.
 
 ## UI Prototype
+![image](https://github.com/user-attachments/assets/ef32dd6a-2edb-44f1-b13b-8b3aee1cf9c2)
 
 
 ## Navigational patterns
