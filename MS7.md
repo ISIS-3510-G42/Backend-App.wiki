@@ -1,6 +1,10 @@
 # Value Proposition (with CAS and Smart features)
 
+Our value proposition is to offer a platform for selling and buying second-hand clothing, contributing to a circular fashion economy and sustainability, while offering better prices than fast fashion. Sellers can quickly post their items and attract potential buyers in less time, without having to care about delivery of the items or high comissions. On the other side, buyers have the access to high quality clothes, in all colors and tastes, for less price by searching and trying-on used clothes in our application. This solution will be an independently-ran marketplace for clothing, that can work on customer-to-customer or business-to-customer interactions.
 
+We will implement smart features, in which we will adapt the user's displayed posts according to the data we have about his/her personal preferences, most or recently searched items, and favorite clothing styles, favoring the user context and attracting him to the app. In addition to this, we will use environmental information such as the time of day, to dynamically adapt the app interface to dark mode, which we will also allow as a permanent setting if wanted. Both features will benefit us, by generating a better overall experience for our users, which will provide a growing network of people interested in selling/buying clothing pieces in the application.
+
+Furthermore, our CAS solutions in the analytics side, will potentially be a great source of data about clothing trends, user's preferences and most searched for items, which we could generate value from, as many big brands would be interested given that the data grows as expected.
 
 
 # UI/UX Aspects and Views
@@ -39,4 +43,6 @@ We will primarily use a modified version of the navigation bar, which is a compo
 
 
 ## Our 12 Views
+![image](https://github.com/user-attachments/assets/a0417776-c314-4264-aa2a-707fc12895e5)
+![image](https://github.com/user-attachments/assets/08fd1e66-d062-4202-af19-518dea7a15b7)
 
