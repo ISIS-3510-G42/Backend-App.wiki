@@ -52,4 +52,7 @@ We will primarily use a modified version of the navigation bar, which is a compo
 
 ![image](https://github.com/user-attachments/assets/20e5f3e7-aeac-4103-b111-74155a00a440)
 ![image](https://github.com/user-attachments/assets/9c081ea0-ad05-4722-8a0f-54b4ab958c3b)
+![image](https://github.com/user-attachments/assets/2b409994-78d6-4e4f-9477-4527acc1317c)
+![image](https://github.com/user-attachments/assets/57825b0d-3739-4530-ac77-c358ae6f6426)
+
 
