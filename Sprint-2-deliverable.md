@@ -35,12 +35,15 @@ BQs implementadas:
 11. Post detail view.
 
 Other features:
+
 a. FastAPI Backend integration with PostgreSQL database.
+
 b. PostgreSQL database deployed in Supabase.
+
 c. Analytics pipeline in the analytics repo with processing and visualization in Microsoft's PowerBI.
 
 
 
 # Ethics video
-
+https://youtu.be/VZd0V05Kl8s
 
