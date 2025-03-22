@@ -45,5 +45,5 @@ c. Analytics pipeline in the analytics repo with processing and visualization in
 
 
 # Ethics video
-https://youtu.be/VZd0V05Kl8s
+https://youtu.be/LIGQR43fj9c
 
