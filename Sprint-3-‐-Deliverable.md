@@ -31,10 +31,10 @@ Multithreading: thread principal se encarga de pintar la interfaz, y los threads
 
 
 # 5) Local storage strategy:
-        Local storage: persistir las Imágenes de los productos publicados por el cliente, y guardar un borrador de la publicación. En caso de que falle la publicación por algún error de conectividad, el cliente no perderá el progreso.
+Local storage: persistir las Imágenes de los productos publicados por el cliente, y guardar un borrador de la publicación. En caso de que falle la publicación por algún error de conectividad, el cliente no perderá el progreso.
 
 # 6) Eventual connectivity strategies:
-        Eventual connectivity: Mensaje de error de conexiónen las páginas. Se muestra en caché lo que ya se tiene. En la pantalla de crear publicación, en caso de que falle la conexión, guardar la publicación en cola, notificar al usuario y esperar a que haya nueva conexión para enviarla.
+Eventual connectivity: Mensaje de error de conexiónen las páginas. Se muestra en caché lo que ya se tiene. En la pantalla de crear publicación, en caso de que falle la conexión, guardar la publicación en cola, notificar al usuario y esperar a que haya nueva conexión para enviarla.
 
 # 7) Caching strategy:
-        Cache temporal: guardar las primeras publicaciones mostradas en el home y en el discover en caso de que se pierda conexión.
+Cache temporal: guardar las primeras publicaciones mostradas en el home y en el discover en caso de que se pierda conexión.
