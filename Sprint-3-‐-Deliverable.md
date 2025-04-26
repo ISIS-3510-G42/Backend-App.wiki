@@ -38,6 +38,8 @@ Eventual connectivity: Mensaje de error de conexiónen las páginas. Se muestra 
 
 Se implementaron avisos de error de conexión en las funcionalidades.
 
+![image](https://github.com/user-attachments/assets/deb3d464-f697-4b06-8ee9-7e2433dd8bcc)
+
 ![image](https://github.com/user-attachments/assets/271ac4a5-b103-4f66-a2c0-cd21ee1519d3)
 
 
