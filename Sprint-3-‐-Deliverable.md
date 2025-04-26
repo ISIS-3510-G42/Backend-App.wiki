@@ -45,3 +45,8 @@ Se implementaron avisos de error de conexión en las funcionalidades.
 
 # 7) Caching strategy:
 Cache temporal: guardar las primeras publicaciones mostradas en el home y en el discover en caso de que se pierda conexión.
+
+![image](https://github.com/user-attachments/assets/c5af996f-b045-46aa-a9d8-7a9bd546ce1e)
+
+
+![image](https://github.com/user-attachments/assets/69a36ccc-2a32-40c2-89d5-7b7ca54ba3b1)
