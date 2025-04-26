@@ -2,23 +2,20 @@
 
 After a thorough revision, all the functionalities are working correctly.
 
-*     Login feature with firebase authentication
-*     Create account using email and password with firebase authentication
-*     Reset password with firebase authentication
-*     Home View; including search bar, bottom navigation bar, promotional banner and featured products.
-*     Discover section; to view all products.
-*     Filters for our discover section; for the user to sort and search for colors, sizes, genre, etc.
-*     Weather integration (using OpenWeather API); to show the user certain clothes based on the current weather using his location dynamically.
-*     Map view (using Google Maps API) to look for nearby used-clothing shops (following our brand purpose).
-*     Creating a Post View using the camera of the device.
-*     Post detail view.
+- Login feature with firebase authentication
+- Create account using email and password with firebase authentication
+- Reset password with firebase authentication
+- Home View; including search bar, bottom navigation bar, promotional banner and featured products.
+- Discover section; to view all products.
+- Filters for our discover section; for the user to sort and search for colors, sizes, genre, etc.
+- Weather integration (using OpenWeather API); to show the user certain clothes based on the current weather using his location dynamically.
+- Map view (using Google Maps API) to look for nearby used-clothing shops (following our brand purpose).
+- Creating a Post View using the camera of the device.
+- Post detail view.
 
 Other features:
-
 a. FastAPI Backend integration with PostgreSQL database.
-
 b. PostgreSQL database deployed in Supabase.
-
 c. Analytics pipeline in the analytics repo with processing and visualization in Microsoft's PowerBI.
 
 
