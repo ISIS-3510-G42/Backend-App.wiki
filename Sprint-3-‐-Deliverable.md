@@ -36,5 +36,12 @@ Local storage: persistir las Imágenes de los productos publicados por el client
 # 6) Eventual connectivity strategies:
 Eventual connectivity: Mensaje de error de conexiónen las páginas. Se muestra en caché lo que ya se tiene. En la pantalla de crear publicación, en caso de que falle la conexión, guardar la publicación en cola, notificar al usuario y esperar a que haya nueva conexión para enviarla.
 
+Se implementaron avisos de error de conexión en las funcionalidades.
+
+![image](https://github.com/user-attachments/assets/271ac4a5-b103-4f66-a2c0-cd21ee1519d3)
+
+
+
+
 # 7) Caching strategy:
 Cache temporal: guardar las primeras publicaciones mostradas en el home y en el discover en caso de que se pierda conexión.
