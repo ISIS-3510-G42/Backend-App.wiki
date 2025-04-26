@@ -28,6 +28,8 @@ c. Analytics pipeline in the analytics repo with processing and visualization in
 
 # 4) Multithreading / concurrency strategy:
 Multithreading: thread principal se encarga de pintar la interfaz, y los threads secundarios se encargan de hacer peticiones a las bases de datos.
+![image](https://github.com/user-attachments/assets/25a02109-6ecf-48a2-936b-acc6d2291f9e)
+
 
 
 # 5) Local storage strategy:
