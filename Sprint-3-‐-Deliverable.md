@@ -55,3 +55,6 @@ Cache temporal: guardar las primeras publicaciones mostradas en el home y en el 
 
 
 ![image](https://github.com/user-attachments/assets/69a36ccc-2a32-40c2-89d5-7b7ca54ba3b1)
+
+
+# 8) Ethics video:
