@@ -16,7 +16,7 @@ in the oral exam, you should do it
 10. Post detail view.
 
 Propuesta de Milton:
-* Como todo no esta implementado, mantener solo lo indispensable:
+* Si hay funcionalidades fallando, mantener solo lo indispensable:
 1. ✅ Login/Register view con firebase authentication
 2. ✅ Home view con catalogo de todos productos (¿mezclar home y discover en uno solo?)
 3. ✅ Post view para crear un nuevo post
@@ -41,16 +41,16 @@ you have to show also snippets of code for the implementation and also the resul
 profiling tool.
 
 # 4. Implement 2 new features in your app.
-Multithreading/concurrency, local storage, caching, eventual connectivity.
-Segun la guia se pueden combinar para que sean 2.
+Must have multithreading/concurrency, local storage, caching, eventual connectivity.
+Segun la guia, se pueden combinar para que sean 2.
 
 1. ✅ Carrito de compras.
-2. ✅ Funcionalidad de comprar sencilla (boton de "comprar" en cada producto, mensaje de "aceptar/rechazar" al dueño)
+2. ✅ Funcionalidad de comprar sencilla (Boton de "comprar" en el carrito de compras y mensaje de "aceptar/rechazar" al dueño para cada post)
 
 # 5. Implement 2 new views.
 
 1. ✅ Carrito de compras view. Al hacer click en comprar, crear PurchaseRequest y solicitud de compra al dueño.
-2. ✅ Profile view. Informacion del usuario, lista de productos posteados con boton de "aceptar/rechazar" si hay solicitud de compra. Y lista de productos comprados que hayan sido aceptados por el dueño.
+2. ✅ Profile view. Informacion del usuario. Lista de productos posteados con boton de "aceptar/rechazar" si hay solicitud de compra. Y lista de productos comprados que hayan sido aceptados por el dueño.
 
 # 6. Implement 2 new business questions.
 Para facilidad propongo hacer estas BQ con Firebase Analytics? 
