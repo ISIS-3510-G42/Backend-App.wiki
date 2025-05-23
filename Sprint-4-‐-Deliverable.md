@@ -18,9 +18,11 @@ in the oral exam, you should do it
 Propuesta de Milton:
 * Como todo no esta implementado, mantener solo lo indispensable:
 1. ✅ Login/Register view con firebase authentication
-2. ✅ Home view con catalogo de todos productos (mezclar home y discover en uno solo)
+2. ✅ Home view con catalogo de todos productos (¿mezclar home y discover en uno solo?)
 3. ✅ Post view para crear un nuevo post
 4. ✅ Map view 
+
+En caso de que ya este funcional todo, proseguir a Sprint 4.
 
 # 2. Value Proposition:
 Propose and justify the value proposition of your app basing on
