@@ -35,6 +35,11 @@ the app. For this you have to first evaluate the performance using the profiling
 before the micro-optimization implementation, then implement the optimization,
 finally use the profiling tool again to test the modified features.
 
+Since you have to show the implementation of micro optimization, you have to show your
+code and the results on the profiling tool before implementing the micro-optimization, then
+you have to show also snippets of code for the implementation and also the results of the
+profiling tool.
+
 # 4. Implement 2 new features in your app.
 Multithreading/concurrency, local storage, caching, eventual connectivity.
 Segun la guia se pueden combinar para que sean 2.
