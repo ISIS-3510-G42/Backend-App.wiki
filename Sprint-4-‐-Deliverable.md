@@ -140,7 +140,7 @@ The applied changes had a noticeable impact on the app’s performance, although
 
 
 # 4. Implement 2 new business questions.
-Para facilidad propongo hacer estas BQ con Firebase Analytics? 
+hacer estas BQ con Firebase Analytics? 
 
 # 5. Video de etica.
 https://github.com/user-attachments/assets/7c1f8e0e-c9b1-406a-98c7-996118024d10
