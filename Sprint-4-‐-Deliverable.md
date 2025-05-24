@@ -13,16 +13,17 @@ in the oral exam, you should do it
 * Funcionalidades del Sprint 4 (abajo se especifican los detalles de estas funcionalidades)
 6. ✅ Product view para revisar posts creados localmente:
 
-<p align="center">
+<p align="left">
   <img src="https://github.com/user-attachments/assets/44208ea8-414b-4ec5-8061-0b22a79b3013" width="200"/>
   <img src="https://github.com/user-attachments/assets/797c0fdb-0357-4723-854b-6a03533f696e" width="200"/>
 </p>
 
 7. ✅ Favorites view para revisar productos favoritos:
 
-![image](https://github.com/user-attachments/assets/7e2e0956-9876-4a51-8de3-1fe631c9851a)
-
-![image](https://github.com/user-attachments/assets/28ba84b1-6e5d-463c-9b63-ef440d39a3c6)
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/7e2e0956-9876-4a51-8de3-1fe631c9851a" width="200"/>
+  <img src="https://github.com/user-attachments/assets/28ba84b1-6e5d-463c-9b63-ef440d39a3c6" width="200"/>
+</p>
 
 
 
