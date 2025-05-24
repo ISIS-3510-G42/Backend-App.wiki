@@ -56,7 +56,7 @@ code and the results on the profiling tool before implementing the micro-optimiz
 you have to show also snippets of code for the implementation and also the results of the
 profiling tool.
 
-1. Micro-optimizacion de memoria
+**1. Micro-optimizacion de memoria:**
 El profile recording muestra que tu aplicación tiene 5,426 clases cargadas con un total de 244,448 instancias en memoria, ocupando aproximadamente 22.4 MB de Native Size y 12.5 MB de Shallow Size. Los datos revelan un uso significativo de buffers nativos (DirectByteBuffer y byte[]), con instancias de hasta 56 KB cada una, lo que sugiere operaciones intensivas de I/O o procesamiento de datos binarios. Además, se observan componentes de Android (como DecorView y LinearLayout) y librerías (OkHttp, Kotlin Reflection) consumiendo memoria. El Retained Size (2.6 MB) indica que hay objetos que retienen memoria indirectamente, pero no se detectan fugas masivas inmediatas. El mayor potencial de optimización está en el manejo de buffers, la reutilización de objetos y la reducción de instancias creadas en operaciones frecuentes.
 
 ![image](https://github.com/user-attachments/assets/3117d019-4afb-426a-b784-64329aaba895)
@@ -69,6 +69,9 @@ Se optimizo el código original aplicando dos cambios significativos: 1) Se elim
 El aumento total en el número de allocations (de 244,448 a 278,372) contrasta con la reducción clara en el consumo de bytes, evidenciando el éxito de la microoptimizacion en el view. Aunque la aplicación generó más objetos en total (posiblemente por mayor uso durante el segundo profiling), los bytes asignados para operaciones críticas (como buffers y arrays) se redujeron significativamente. Esto confirma que los cambios, eliminar el LaunchedEffect innecesario y agregar keys al LazyColumn, optimizaron precisamente el manejo de memoria para datos binarios y estructuras temporales, cumpliendo el objetivo principal. El equilibrio entre más allocations pero menos consumo de bytes refleja una ganancia en eficiencia: la app es ahora más liviana en operaciones costosas, aunque podría mejorarse aún el control de objetos efímeros.
 
 ![image](https://github.com/user-attachments/assets/4dccd6cd-1ce2-4ae2-ad49-fa44f136657f)
+
+
+**2. Micro-optimizacion de telemetry:**
 
 
 
