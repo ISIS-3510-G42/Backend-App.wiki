@@ -66,6 +66,10 @@ Se optimizo el código original aplicando dos cambios significativos: 1) Se elim
 ![image](https://github.com/user-attachments/assets/7e40ec8e-1716-4109-af61-532794bb0264)
 
 
+El aumento total en el número de allocations (de 244,448 a 278,372) contrasta con la reducción clara en el consumo de bytes, evidenciando el éxito de la microoptimizacion en el view. Aunque la aplicación generó más objetos en total (posiblemente por mayor uso durante el segundo profiling), los bytes asignados para operaciones críticas (como buffers y arrays) se redujeron significativamente. Esto confirma que los cambios, eliminar el LaunchedEffect innecesario y agregar keys al LazyColumn, optimizaron precisamente el manejo de memoria para datos binarios y estructuras temporales, cumpliendo el objetivo principal. El equilibrio entre más allocations pero menos consumo de bytes refleja una ganancia en eficiencia: la app es ahora más liviana en operaciones costosas, aunque podría mejorarse aún el control de objetos efímeros.
+
+![image](https://github.com/user-attachments/assets/4dccd6cd-1ce2-4ae2-ad49-fa44f136657f)
+
 
 
 # 4. Implement 2 new business questions.
