@@ -48,8 +48,11 @@ En el archivo FavoritesRepository.kt, se implemento la siguiente estrategia de c
 To ensure a smooth and responsive user experience, coroutines were implemented for thread management.
 In the case of the PostsCreated screen, all UI rendering is handled by the main thread, while database operations such as inserts and queries are offloaded to the IO Dispatcher, which operates in a separate background thread.
 This design not only improves CPU efficiency but also ensures that the UI remains fluid and free from performance bottlenecks caused by heavy I/O operations.
+
 ![image](https://github.com/user-attachments/assets/187e687d-b51e-47b0-8e86-e0d1c09f416e)
+
 ![image](https://github.com/user-attachments/assets/cffd3962-3a48-4e89-b379-4ddb58925b4f)
+
 ## 2
 En el archivo FavoritesViewModel.kt se implemento la estrategia de multithreading, utilizando corrutinas de Kotlin con el viewModelScope para ejecutar tareas en segundo plano sin bloquear la interfaz del usuario. Las funciones mostradas se ejecutan en el hilo Dispatchers.IO y los resultados se envian al hilo principal Dispatchers.Main para actualizar el estado observable LiveData. De este modo, se asegura una interfaz fluida mientras las operaciones se realizan en segundo plano.
 
@@ -93,7 +96,50 @@ El aumento total en el número de allocations (de 244,448 a 278,372) contrasta c
 
 
 **2. Micro-optimizacion de telemetry:**
+## Performance Analysis: Profiling with Android Studio (Telemetry)
+As part of the continuous improvement process in our app development, we conducted a detailed performance analysis (profiling) focused on the post creation feature and the navigation through the "Created Posts" screen. The main objective was to identify bottlenecks in CPU usage, memory consumption, and thread handling, and then apply micro-optimizations to ensure more efficient use of the device’s resources.
 
+### Initial State Before Optimization
+Before applying any changes, we ran a Telemetry session using Android Studio while navigating through the created posts screen. Below is the screenshot showing the initial state:
+
+![image](https://github.com/user-attachments/assets/ce13cb13-8710-4aa3-8fa7-31fc03113f87)
+
+From a preliminary perspective, we observed several relevant aspects:
+* Memory usage was close to 250 MB, with a large portion categorized as Others, which suggests accumulation of temporary objects or buffers not being released properly.
+* CPU showed frequent spikes above 50%, likely caused by unnecessary recompositions in the post list.
+* The number of active threads was around 89. While no leaks were detected, there was inconsistent and unpredictable activity in the RenderThread.
+
+### Applied Micro-Optimizations
+Based on the previous observations, we implemented the following targeted adjustments in the code:
+
+* Use of remember for the ViewModel and derived states, to avoid redundant recompositions.
+
+![image](https://github.com/user-attachments/assets/1b510e78-c98e-4b30-a2c9-fe92e6d4d589)
+
+
+* Removal of unnecessary states that were being recalculated without need.
+
+![image](https://github.com/user-attachments/assets/b0c43bb6-b1b6-484d-9220-73eb2edca1e6)
+
+* Proper use of LazyColumn and items() with a unique key for each item, ensuring more efficient rendering of the list.
+
+![image](https://github.com/user-attachments/assets/c40a3423-78ef-493a-9965-7978288551e9)
+
+* Minimization of unnecessary effects such as LaunchedEffect without dependencies, which could cause unneeded repeated executions.
+
+### Results After Optimization
+After applying the improvements, we repeated the navigation and post creation process, resulting in the following performance profile:
+
+![image](https://github.com/user-attachments/assets/ca2331d2-174d-4e1f-97ee-0d91baf6e301)
+
+The results were positive:
+
+* Memory usage stabilized at 232.7 MB, without progressive growth and with reduced fragmentation. The Others category remained, but without unexpected increases.
+* CPU activity significantly decreased, with most spikes staying below 50%, indicating a reduction in unnecessary recompositions.
+* The number of active threads remained stable (between 80 and 89), with no signs of excessive creation or blocking, and with lower activity in the RenderThread.
+
+### Conclusion
+The applied changes had a noticeable impact on the app’s performance, although not in an abrupt or dramatic way. This is expected, given that the application is relatively small and does not yet contain many potential "leak" points or heavy processing areas. While there were measurable improvements in CPU usage and memory stabilization, the optimizations did not result in drastic changes. Nevertheless, this reinforces the value of continuous profiling and adherence to best practices—such as efficient state handling and minimizing unnecessary recompositions in Jetpack Compose—even in early-stage or lightweight applications.
 
 
 # 4. Implement 2 new business questions.
