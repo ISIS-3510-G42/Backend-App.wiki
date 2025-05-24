@@ -46,15 +46,50 @@ your implemented features, implemented business questions, proposed revenue
 model, and collected data. (This is evaluated in the Wiki)
 
 # 3. Micro-optimization strategies:
-Design, implement and justify micro-optimization strategies within
-the app. For this you have to first evaluate the performance using the profiling tool
-before the micro-optimization implementation, then implement the optimization,
-finally use the profiling tool again to test the modified features.
+##Part 1.
+### Performance Analysis: Profiling Telemetry with Android Studio
+As part of the continuous improvement process in our app development, we conducted a detailed performance analysis focused on the post creation feature and the navigation through the "Created Posts" screen. The main objective was to identify bottlenecks in CPU usage, memory consumption, and thread handling, and then apply micro-optimizations to ensure more efficient use of the device’s resources.
+#### Initial State Before Micro optimizations
+Before applying any changes, we ran a Telemetry session using Android Studio while navigating through the created posts screen. Below is the screenshot showing the initial state:
+![image](https://github.com/user-attachments/assets/44e07460-542d-4f2e-b3fc-b1c227d667ee)
 
-Since you have to show the implementation of micro optimization, you have to show your
-code and the results on the profiling tool before implementing the micro-optimization, then
-you have to show also snippets of code for the implementation and also the results of the
-profiling tool.
+From a preliminary perspective, we observed several relevant aspects:
+
+* Memory usage was close to 250 MB, with a large portion categorized as Others, which suggests accumulation of temporary objects or buffers not being released properly.
+
+* CPU showed frequent spikes above 50%, likely caused by unnecessary recompositions in the post list.
+
+* The number of active threads was around 89. While no leaks were detected, there was inconsistent and unpredictable activity in the RenderThread.
+
+#### Applied Micro-Optimizations
+Based on the previous observations, we implemented the following targeted adjustments in the code:
+
+- Use of remember for the ViewModel and derivated states, to avoid redundant recompositions.
+
+![image](https://github.com/user-attachments/assets/245b30a0-1803-41bc-a7c0-10f68222b634)
+
+- Removal of unnecessary states that were being recalculated without need.
+![image](https://github.com/user-attachments/assets/d780aca5-38d5-4609-9595-ca48a77574ff)
+
+- Proper use of LazyColumn and items() with a unique key for each item, ensuring more efficient rendering of the list.
+![image](https://github.com/user-attachments/assets/379e9dd9-73b0-4ab9-b19f-5f2d643f265a)
+
+- Minimization of unnecessary effects such as LaunchedEffect without dependencies, which could cause unneeded repeated executions.
+
+#### Results After Optimization
+After applying the improvements, we repeated the navigation and post creation process, resulting in the following performance profile:
+
+The results were positive:
+
+* Memory usage stabilized at 232.7 MB, without progressive growth and with reduced fragmentation. The Others category remained, but without unexpected increases.
+
+* CPU activity significantly decreased, with most spikes staying below 50%, indicating a reduction in unnecessary recompositions.
+
+* The number of active threads remained stable (between 80 and 89), with no signs of excessive creation or blocking, and with lower activity in the RenderThread.
+
+#### Conclusion
+
+The applied changes had a noticeable impact on the app’s performance, although not in an abrupt or dramatic way. This is expected, given that the application is relatively small and does not yet contain many potential "leak" points or heavy processing areas. While there were measurable improvements in CPU usage and memory stabilization, the optimizations did not result in drastic changes. Nevertheless, this reinforces the value of continuous profiling and adherence to best practices—such as efficient state handling and minimizing unnecessary recompositions in Jetpack Compose—even in early-stage or lightweight applications.
 
 # 4. Implement 2 new business questions.
 Para facilidad propongo hacer estas BQ con Firebase Analytics? 
