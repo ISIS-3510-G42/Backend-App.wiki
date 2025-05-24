@@ -28,13 +28,16 @@ in the oral exam, you should do it
 * Estrategias implementadas:
 1. Local storage:
 A local database was created using Room. It includes its own Repository, DAO, and Entity to manage the data stored on the device.
-Repository:
+* Repository:
+
 <img src="https://github.com/user-attachments/assets/0c3989fd-bcb6-4d3f-a2b7-c967b8774f31" width="250"/>
 
-DAO:
+* DAO:
+
 <img src="https://github.com/user-attachments/assets/42fe0a36-1919-48a5-9e10-c8972c594ef3" width="250"/>
 
-Entity:
+* Entity:
+
 <img src="https://github.com/user-attachments/assets/ff66d9e3-6a80-48c9-98f8-41137d2e1a60" width="250"/>
 
 For the post creation functionality, it was decided that upon clicking the Submit Post button, a new entry would be inserted into the local database. This approach allows us to test and validate the application's core functionality without relying on a remote server.
