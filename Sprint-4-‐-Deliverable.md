@@ -67,6 +67,11 @@ Since both the post creation function and the post listing screen rely entirely 
 In addition, default messages have been implemented across key screens to notify users when the application detects a lack of connectivity.
 This ensures a consistent user experience and reinforces the app’s offline-first approach, which is especially useful in environments with unreliable or limited network access.
 
+![image](https://github.com/user-attachments/assets/bd476293-ee3b-49d3-b894-7c65ed433bf6)
+
+![image](https://github.com/user-attachments/assets/d2aebb8f-c8aa-4ae4-84bd-c0230ce40c3d)
+
+
 # 2. Value Proposition:
 Our second-hand clothing marketplace app offers a streamlined, user-friendly experience designed to make buying and selling used clothes accessible, efficient, and appealing. By integrating features such as a personalized favorites section, a discover feed with filtering options, detailed product views, and an intuitive product creation interface, the app empowers users to interact meaningfully with the platform whether they are buyers or sellers. These features not only enhance engagement but also support the app’s mission to encourage sustainable fashion consumption through second-hand commerce.
 
