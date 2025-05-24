@@ -21,10 +21,9 @@ in the oral exam, you should do it
 7. ✅ Favorites view para revisar productos favoritos:
 
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/7e2e0956-9876-4a51-8de3-1fe631c9851a" width="200"/>
+  <img src="https://github.com/user-attachments/assets/5e6cd1fd-fdfe-4987-9d78-161f2910f68e" width="200"/>
   <img src="https://github.com/user-attachments/assets/28ba84b1-6e5d-463c-9b63-ef440d39a3c6" width="200"/>
 </p>
-
 
 
 Must have multithreading/concurrency, local storage, caching, eventual connectivity.
