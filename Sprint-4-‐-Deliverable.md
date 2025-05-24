@@ -65,9 +65,11 @@ In addition, default messages have been implemented across key screens to notify
 This ensures a consistent user experience and reinforces the app’s offline-first approach, which is especially useful in environments with unreliable or limited network access.
 
 # 2. Value Proposition:
-Propose and justify the value proposition of your app basing on
-your implemented features, implemented business questions, proposed revenue
-model, and collected data. (This is evaluated in the Wiki)
+Our second-hand clothing marketplace app offers a streamlined, user-friendly experience designed to make buying and selling used clothes accessible, efficient, and appealing. By integrating features such as a personalized favorites section, a discover feed with filtering options, detailed product views, and an intuitive product creation interface, the app empowers users to interact meaningfully with the platform whether they are buyers or sellers. These features not only enhance engagement but also support the app’s mission to encourage sustainable fashion consumption through second-hand commerce.
+
+The app has been developed with a strong focus on responsiveness and user accessibility. Through local storage and offline functionality, users can browse and list products without requiring constant internet access, ensuring reliability in diverse connectivity environments. Moreover, the app gathers data on user interactions, product preferences, and listing behaviors, which informs both design improvements and business insights.
+
+From a business standpoint, the app is designed to support a freemium model with monetization options such as promoted listings and potential transaction fees, offering scalability while maintaining a user-first experience. The collected data also provides actionable information on user interests and market trends, enabling the refinement of features and revenue strategies. Overall, the app delivers clear value by combining practical functionality, sustainable commerce, and a data-informed business foundation in a cohesive mobile experience.
 
 # 3. Micro-optimization strategies:
 Design, implement and justify micro-optimization strategies within
