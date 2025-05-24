@@ -29,11 +29,13 @@ in the oral exam, you should do it
 1. Local storage:
 A local database was created using Room. It includes its own Repository, DAO, and Entity to manage the data stored on the device.
 Repository:
-![image](https://github.com/user-attachments/assets/0c3989fd-bcb6-4d3f-a2b7-c967b8774f31)
+<img src="https://github.com/user-attachments/assets/0c3989fd-bcb6-4d3f-a2b7-c967b8774f31" width="250"/>
+
 DAO:
-![image](https://github.com/user-attachments/assets/42fe0a36-1919-48a5-9e10-c8972c594ef3)
+<img src="https://github.com/user-attachments/assets/42fe0a36-1919-48a5-9e10-c8972c594ef3" width="250"/>
+
 Entity:
-![image](https://github.com/user-attachments/assets/ff66d9e3-6a80-48c9-98f8-41137d2e1a60)
+<img src="https://github.com/user-attachments/assets/ff66d9e3-6a80-48c9-98f8-41137d2e1a60" width="250"/>
 
 For the post creation functionality, it was decided that upon clicking the Submit Post button, a new entry would be inserted into the local database. This approach allows us to test and validate the application's core functionality without relying on a remote server.
 Additionally, a new screen called PostsCreated was developed to display the list of posts stored locally. This screen retrieves data directly from the local Room database and reflects any new posts created by the user.
@@ -44,7 +46,6 @@ En el archivo FavoritesRepository.kt, se implemento la siguiente estrategia de c
 <img src="https://github.com/user-attachments/assets/0d8ce26d-cdaa-4684-9bed-53fc493c616d" width="250"/>
 
 3. Multithreading/concurrency:
-### 1
 To ensure a smooth and responsive user experience, coroutines were implemented for thread management.
 In the case of the PostsCreated screen, all UI rendering is handled by the main thread, while database operations such as inserts and queries are offloaded to the IO Dispatcher, which operates in a separate background thread.
 This design not only improves CPU efficiency but also ensures that the UI remains fluid and free from performance bottlenecks caused by heavy I/O operations.
@@ -53,7 +54,6 @@ This design not only improves CPU efficiency but also ensures that the UI remain
 
 ![image](https://github.com/user-attachments/assets/cffd3962-3a48-4e89-b379-4ddb58925b4f)
 
-## 2
 En el archivo FavoritesViewModel.kt se implemento la estrategia de multithreading, utilizando corrutinas de Kotlin con el viewModelScope para ejecutar tareas en segundo plano sin bloquear la interfaz del usuario. Las funciones mostradas se ejecutan en el hilo Dispatchers.IO y los resultados se envian al hilo principal Dispatchers.Main para actualizar el estado observable LiveData. De este modo, se asegura una interfaz fluida mientras las operaciones se realizan en segundo plano.
 
 <img src="https://github.com/user-attachments/assets/1e1c4aef-7270-4db0-8bc5-1e3ef461e6d0" width="250"/>
@@ -98,10 +98,10 @@ El aumento total en el número de allocations (de 244,448 a 278,372) contrasta c
 
 
 **2. Micro-optimizacion de telemetry:**
-## Performance Analysis: Profiling with Android Studio (Telemetry)
+Performance Analysis: Profiling with Android Studio (Telemetry)
 As part of the continuous improvement process in our app development, we conducted a detailed performance analysis (profiling) focused on the post creation feature and the navigation through the "Created Posts" screen. The main objective was to identify bottlenecks in CPU usage, memory consumption, and thread handling, and then apply micro-optimizations to ensure more efficient use of the device’s resources.
 
-### Initial State Before Optimization
+Initial State Before Optimization
 Before applying any changes, we ran a Telemetry session using Android Studio while navigating through the created posts screen. Below is the screenshot showing the initial state:
 
 ![image](https://github.com/user-attachments/assets/ce13cb13-8710-4aa3-8fa7-31fc03113f87)
@@ -111,7 +111,7 @@ From a preliminary perspective, we observed several relevant aspects:
 * CPU showed frequent spikes above 50%, likely caused by unnecessary recompositions in the post list.
 * The number of active threads was around 89. While no leaks were detected, there was inconsistent and unpredictable activity in the RenderThread.
 
-### Applied Micro-Optimizations
+Applied Micro-Optimizations
 Based on the previous observations, we implemented the following targeted adjustments in the code:
 
 * Use of remember for the ViewModel and derived states, to avoid redundant recompositions.
@@ -129,7 +129,7 @@ Based on the previous observations, we implemented the following targeted adjust
 
 * Minimization of unnecessary effects such as LaunchedEffect without dependencies, which could cause unneeded repeated executions.
 
-### Results After Optimization
+Results After Optimization
 After applying the improvements, we repeated the navigation and post creation process, resulting in the following performance profile:
 
 ![image](https://github.com/user-attachments/assets/ca2331d2-174d-4e1f-97ee-0d91baf6e301)
@@ -140,7 +140,7 @@ The results were positive:
 * CPU activity significantly decreased, with most spikes staying below 50%, indicating a reduction in unnecessary recompositions.
 * The number of active threads remained stable (between 80 and 89), with no signs of excessive creation or blocking, and with lower activity in the RenderThread.
 
-### Conclusion
+Conclusion:
 The applied changes had a noticeable impact on the app’s performance, although not in an abrupt or dramatic way. This is expected, given that the application is relatively small and does not yet contain many potential "leak" points or heavy processing areas. While there were measurable improvements in CPU usage and memory stabilization, the optimizations did not result in drastic changes. Nevertheless, this reinforces the value of continuous profiling and adherence to best practices—such as efficient state handling and minimizing unnecessary recompositions in Jetpack Compose—even in early-stage or lightweight applications.
 
 
