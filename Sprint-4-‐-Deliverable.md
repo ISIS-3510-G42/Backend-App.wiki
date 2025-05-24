@@ -1,3 +1,9 @@
+## Develop by:
+John Jairo Serrato
+Milton Mesa.
+
+Nota: En los commits aparece otro usuario 'JsD1834' es porque tuve (John) un problema con mi computador y tuve que pedir uno prestado y Android Studio a veces detectaba el cambio de sesión y aveces no.
+
 # 1. Fixes from Sprint 2 and Sprint 3:
 ## Funcionalidades del Sprint 2 y 3
 * ✅ Login/Register view con firebase authentication
