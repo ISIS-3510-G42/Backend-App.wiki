@@ -1,8 +1,4 @@
 # 1. Fixes from Sprint 2 and Sprint 3:
-If you haven’t done it yet, implement all the features from Sprint 2 and 3. If you
-have to change or improve any feature because of the feedback that you received
-in the oral exam, you should do it
-
 ## Funcionalidades del Sprint 2 y 3
 * ✅ Login/Register view con firebase authentication
 * ✅ Home view con productos recomendados (bottom navigation bar, featured products, falta weather integration)
@@ -75,16 +71,6 @@ The app has been developed with a strong focus on responsiveness and user access
 From a business standpoint, the app is designed to support a freemium model with monetization options such as promoted listings and potential transaction fees, offering scalability while maintaining a user-first experience. The collected data also provides actionable information on user interests and market trends, enabling the refinement of features and revenue strategies. Overall, the app delivers clear value by combining practical functionality, sustainable commerce, and a data-informed business foundation in a cohesive mobile experience.
 
 # 3. Micro-optimization strategies:
-Design, implement and justify micro-optimization strategies within
-the app. For this you have to first evaluate the performance using the profiling tool
-before the micro-optimization implementation, then implement the optimization,
-finally use the profiling tool again to test the modified features.
-
-Since you have to show the implementation of micro optimization, you have to show your
-code and the results on the profiling tool before implementing the micro-optimization, then
-you have to show also snippets of code for the implementation and also the results of the
-profiling tool.
-
 ## **1. Micro-optimizacion de memoria:**
 El profile recording muestra que tu aplicación tiene 5,426 clases cargadas con un total de 244,448 instancias en memoria, ocupando aproximadamente 22.4 MB de Native Size y 12.5 MB de Shallow Size. Los datos revelan un uso significativo de buffers nativos (DirectByteBuffer y byte[]), con instancias de hasta 56 KB cada una, lo que sugiere operaciones intensivas de I/O o procesamiento de datos binarios. Además, se observan componentes de Android (como DecorView y LinearLayout) y librerías (OkHttp, Kotlin Reflection) consumiendo memoria. El Retained Size (2.6 MB) indica que hay objetos que retienen memoria indirectamente, pero no se detectan fugas masivas inmediatas. El mayor potencial de optimización está en el manejo de buffers, la reutilización de objetos y la reducción de instancias creadas en operaciones frecuentes.
 
