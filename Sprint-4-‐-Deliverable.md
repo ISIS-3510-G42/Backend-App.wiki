@@ -46,7 +46,7 @@ your implemented features, implemented business questions, proposed revenue
 model, and collected data. (This is evaluated in the Wiki)
 
 # 3. Micro-optimization strategies:
-##Part 1.
+## Part 1.
 ### Performance Analysis: Profiling Telemetry with Android Studio
 As part of the continuous improvement process in our app development, we conducted a detailed performance analysis focused on the post creation feature and the navigation through the "Created Posts" screen. The main objective was to identify bottlenecks in CPU usage, memory consumption, and thread handling, and then apply micro-optimizations to ensure more efficient use of the device’s resources.
 #### Initial State Before Micro optimizations
@@ -78,6 +78,9 @@ Based on the previous observations, we implemented the following targeted adjust
 
 #### Results After Optimization
 After applying the improvements, we repeated the navigation and post creation process, resulting in the following performance profile:
+
+![image](https://github.com/user-attachments/assets/ae0ef634-e2d1-4c36-9732-8c37bd74acde)
+
 
 The results were positive:
 
