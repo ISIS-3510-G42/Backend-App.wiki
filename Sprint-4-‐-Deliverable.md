@@ -4,21 +4,21 @@ have to change or improve any feature because of the feedback that you received
 in the oral exam, you should do it
 
 ## Funcionalidades del Sprint 2 y 3
-1. ✅ Login/Register view con firebase authentication
-2. ✅ Home view con productos recomendados (bottom navigation bar, featured products, falta weather integration)
-3. ✅ Discover view con catalogo de todos los productos (search bar, filters)
-4. ✅ Post view para crear un nuevo post (device camera)
-5. ✅ Map view para revisar tiendas cercanas (Google Maps API)
+* ✅ Login/Register view con firebase authentication
+* ✅ Home view con productos recomendados (bottom navigation bar, featured products, falta weather integration)
+* ✅ Discover view con catalogo de todos los productos (search bar, filters)
+* ✅ Post view para crear un nuevo post (device camera)
+* ✅ Map view para revisar tiendas cercanas (Google Maps API)
 
 ## Funcionalidades del Sprint 4 (abajo se especifican los detalles de estas funcionalidades)
-6. ✅ Product view para revisar posts creados localmente:
+* ✅ Product view para revisar posts creados localmente:
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/44208ea8-414b-4ec5-8061-0b22a79b3013" width="200"/>
   <img src="https://github.com/user-attachments/assets/797c0fdb-0357-4723-854b-6a03533f696e" width="200"/>
 </p>
 
-7. ✅ Favorites view para revisar productos favoritos:
+* ✅ Favorites view para revisar productos favoritos:
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/5e6cd1fd-fdfe-4987-9d78-161f2910f68e" width="200"/>
