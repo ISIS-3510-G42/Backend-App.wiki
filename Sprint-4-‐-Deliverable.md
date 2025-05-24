@@ -3,14 +3,14 @@ If you haven’t done it yet, implement all the features from Sprint 2 and 3. If
 have to change or improve any feature because of the feedback that you received
 in the oral exam, you should do it
 
-* Funcionalidades del Sprint 2 y 3
+## Funcionalidades del Sprint 2 y 3
 1. ✅ Login/Register view con firebase authentication
 2. ✅ Home view con productos recomendados (bottom navigation bar, featured products, falta weather integration)
 3. ✅ Discover view con catalogo de todos los productos (search bar, filters)
 4. ✅ Post view para crear un nuevo post (device camera)
 5. ✅ Map view para revisar tiendas cercanas (Google Maps API)
 
-* Funcionalidades del Sprint 4 (abajo se especifican los detalles de estas funcionalidades)
+## Funcionalidades del Sprint 4 (abajo se especifican los detalles de estas funcionalidades)
 6. ✅ Product view para revisar posts creados localmente:
 
 <p align="left">
@@ -25,8 +25,8 @@ in the oral exam, you should do it
   <img src="https://github.com/user-attachments/assets/28ba84b1-6e5d-463c-9b63-ef440d39a3c6" width="200"/>
 </p>
 
-* Estrategias implementadas:
-1. Local storage:
+## Estrategias implementadas:
+### 1. Local storage:
 A local database was created using Room. It includes its own Repository, DAO, and Entity to manage the data stored on the device.
 * Repository:
 
@@ -43,12 +43,12 @@ A local database was created using Room. It includes its own Repository, DAO, an
 For the post creation functionality, it was decided that upon clicking the Submit Post button, a new entry would be inserted into the local database. This approach allows us to test and validate the application's core functionality without relying on a remote server.
 Additionally, a new screen called PostsCreated was developed to display the list of posts stored locally. This screen retrieves data directly from the local Room database and reflects any new posts created by the user.
 
-2. Caching:
+### 2. Caching:
 En el archivo FavoritesRepository.kt, se implemento la siguiente estrategia de caching. Almacena en memoria RAM el conjunto de IDs de productos favoritos en la variable privada "cachedFavoriteIds". La primera vez que se necesita esta informacion, se carga desde SharedPreferences. Las siguientes veces se usa desde la memoria RAM, lo cual mejora el rendimiento. De igual manera, al agregar o eliminar un favorito, se actualiza tanto en cache de memoria como en el backend, asegurando consistencia. Esta tecnica permite mantener la persistencia entre sesiones, asegurando la resiliencia ante fallos. 
 
 <img src="https://github.com/user-attachments/assets/0d8ce26d-cdaa-4684-9bed-53fc493c616d" width="250"/>
 
-3. Multithreading/concurrency:
+### 3. Multithreading/concurrency:
 To ensure a smooth and responsive user experience, coroutines were implemented for thread management.
 In the case of the PostsCreated screen, all UI rendering is handled by the main thread, while database operations such as inserts and queries are offloaded to the IO Dispatcher, which operates in a separate background thread.
 This design not only improves CPU efficiency but also ensures that the UI remains fluid and free from performance bottlenecks caused by heavy I/O operations.
@@ -62,7 +62,7 @@ En el archivo FavoritesViewModel.kt se implemento la estrategia de multithreadin
 <img src="https://github.com/user-attachments/assets/1e1c4aef-7270-4db0-8bc5-1e3ef461e6d0" width="250"/>
 
 
-4. Eventual connectivity:
+### 4. Eventual connectivity:
 Since both the post creation function and the post listing screen rely entirely on local storage, the app continues to function correctly even without an internet connection.
 In addition, default messages have been implemented across key screens to notify users when the application detects a lack of connectivity.
 This ensures a consistent user experience and reinforces the app’s offline-first approach, which is especially useful in environments with unreliable or limited network access.
@@ -85,7 +85,7 @@ code and the results on the profiling tool before implementing the micro-optimiz
 you have to show also snippets of code for the implementation and also the results of the
 profiling tool.
 
-**1. Micro-optimizacion de memoria:**
+## **1. Micro-optimizacion de memoria:**
 El profile recording muestra que tu aplicación tiene 5,426 clases cargadas con un total de 244,448 instancias en memoria, ocupando aproximadamente 22.4 MB de Native Size y 12.5 MB de Shallow Size. Los datos revelan un uso significativo de buffers nativos (DirectByteBuffer y byte[]), con instancias de hasta 56 KB cada una, lo que sugiere operaciones intensivas de I/O o procesamiento de datos binarios. Además, se observan componentes de Android (como DecorView y LinearLayout) y librerías (OkHttp, Kotlin Reflection) consumiendo memoria. El Retained Size (2.6 MB) indica que hay objetos que retienen memoria indirectamente, pero no se detectan fugas masivas inmediatas. El mayor potencial de optimización está en el manejo de buffers, la reutilización de objetos y la reducción de instancias creadas en operaciones frecuentes.
 
 ![image](https://github.com/user-attachments/assets/3117d019-4afb-426a-b784-64329aaba895)
@@ -100,11 +100,11 @@ El aumento total en el número de allocations (de 244,448 a 278,372) contrasta c
 ![image](https://github.com/user-attachments/assets/4dccd6cd-1ce2-4ae2-ad49-fa44f136657f)
 
 
-**2. Micro-optimizacion de telemetry:**
+## **2. Micro-optimizacion de telemetry:**
 Performance Analysis: Profiling with Android Studio (Telemetry)
 As part of the continuous improvement process in our app development, we conducted a detailed performance analysis (profiling) focused on the post creation feature and the navigation through the "Created Posts" screen. The main objective was to identify bottlenecks in CPU usage, memory consumption, and thread handling, and then apply micro-optimizations to ensure more efficient use of the device’s resources.
 
-Initial State Before Optimization
+### Initial State Before Optimization:
 Before applying any changes, we ran a Telemetry session using Android Studio while navigating through the created posts screen. Below is the screenshot showing the initial state:
 
 ![image](https://github.com/user-attachments/assets/ce13cb13-8710-4aa3-8fa7-31fc03113f87)
@@ -114,7 +114,7 @@ From a preliminary perspective, we observed several relevant aspects:
 * CPU showed frequent spikes above 50%, likely caused by unnecessary recompositions in the post list.
 * The number of active threads was around 89. While no leaks were detected, there was inconsistent and unpredictable activity in the RenderThread.
 
-Applied Micro-Optimizations
+### Applied Micro-Optimizations
 Based on the previous observations, we implemented the following targeted adjustments in the code:
 
 * Use of remember for the ViewModel and derived states, to avoid redundant recompositions.
@@ -132,7 +132,7 @@ Based on the previous observations, we implemented the following targeted adjust
 
 * Minimization of unnecessary effects such as LaunchedEffect without dependencies, which could cause unneeded repeated executions.
 
-Results After Optimization
+### Results After Optimization
 After applying the improvements, we repeated the navigation and post creation process, resulting in the following performance profile:
 
 ![image](https://github.com/user-attachments/assets/ca2331d2-174d-4e1f-97ee-0d91baf6e301)
@@ -143,7 +143,7 @@ The results were positive:
 * CPU activity significantly decreased, with most spikes staying below 50%, indicating a reduction in unnecessary recompositions.
 * The number of active threads remained stable (between 80 and 89), with no signs of excessive creation or blocking, and with lower activity in the RenderThread.
 
-Conclusion:
+### Conclusion:
 The applied changes had a noticeable impact on the app’s performance, although not in an abrupt or dramatic way. This is expected, given that the application is relatively small and does not yet contain many potential "leak" points or heavy processing areas. While there were measurable improvements in CPU usage and memory stabilization, the optimizations did not result in drastic changes. Nevertheless, this reinforces the value of continuous profiling and adherence to best practices—such as efficient state handling and minimizing unnecessary recompositions in Jetpack Compose—even in early-stage or lightweight applications.
 
 
