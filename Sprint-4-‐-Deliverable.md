@@ -25,8 +25,20 @@ in the oral exam, you should do it
   <img src="https://github.com/user-attachments/assets/28ba84b1-6e5d-463c-9b63-ef440d39a3c6" width="200"/>
 </p>
 
+* Estrategias implementadas:
+1. Local storage:
+2. Caching:
+En el archivo FavoritesRepository.kt, se implemento la siguiente estrategia de caching. Almacena en memoria RAM el conjunto de IDs de productos favoritos en la variable privada "cachedFavoriteIds". La primera vez que se necesita esta informacion, se carga desde SharedPreferences. Las siguientes veces se usa desde la memoria RAM, lo cual mejora el rendimiento. De igual manera, al agregar o eliminar un favorito, se actualiza tanto en cache de memoria como en el backend, asegurando consistencia. Esta tecnica permite mantener la persistencia entre sesiones, asegurando la resiliencia ante fallos. 
 
-Must have multithreading/concurrency, local storage, caching, eventual connectivity.
+![image](https://github.com/user-attachments/assets/0d8ce26d-cdaa-4684-9bed-53fc493c616d)
+
+3. Multithreading/concurrency:
+En el archivo FavoritesViewModel.kt se implemento la estrategia de multithreading, utilizando corrutinas de Kotlin con el viewModelScope para ejecutar tareas en segundo plano sin bloquear la interfaz del usuario. Las funciones mostradas se ejecutan en el hilo Dispatchers.IO y los resultados se envian al hilo principal Dispatchers.Main para actualizar el estado observable LiveData. De este modo, se asegura una interfaz fluida mientras las operaciones se realizan en segundo plano.
+
+![image](https://github.com/user-attachments/assets/1e1c4aef-7270-4db0-8bc5-1e3ef461e6d0)
+
+
+4. Eventual connectivity:
 
 # 2. Value Proposition:
 Propose and justify the value proposition of your app basing on
