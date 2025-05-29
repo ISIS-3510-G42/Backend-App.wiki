@@ -17,7 +17,7 @@ Nota: En los commits aparece otro usuario 'JsD1834' es porque tuve (John) un pro
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/44208ea8-414b-4ec5-8061-0b22a79b3013" width="200"/>
-  <img src="https://github.com/user-attachments/assets/797c0fdb-0357-4723-854b-6a03533f696e" width="200"/>
+  <img src="https://github.com/user-attachments/assets/0528a631-1546-4419-95ba-f9b1c7641ba2" width="200"/>
 </p>
 
 * ✅ Favorites view para revisar productos favoritos:
@@ -28,8 +28,6 @@ Nota: En los commits aparece otro usuario 'JsD1834' es porque tuve (John) un pro
 </p>
 
 * ✅ Carrito con funcionalidad de compras persistida en el backend e impresion de recibos en local storage
-
-
 
 * ✅ Vista de perfil con la informacion del perfil persistida en backend
 
