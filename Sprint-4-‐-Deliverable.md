@@ -27,6 +27,14 @@ Nota: En los commits aparece otro usuario 'JsD1834' es porque tuve (John) un pro
   <img src="https://github.com/user-attachments/assets/28ba84b1-6e5d-463c-9b63-ef440d39a3c6" width="200"/>
 </p>
 
+* ✅ Carrito con funcionalidad de compras persistida en el backend e impresion de recibos en local storage
+
+
+
+* ✅ Vista de perfil con la informacion del perfil persistida en backend
+
+
+
 ## Estrategias implementadas:
 ### 1. Local storage:
 A local database was created using Room. It includes its own Repository, DAO, and Entity to manage the data stored on the device.
