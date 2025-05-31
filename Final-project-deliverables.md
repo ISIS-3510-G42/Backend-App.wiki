@@ -73,8 +73,6 @@ Examples of good business questions:
 * What kind of data do you need to store? Remote storage -> Database, product pictures, user information. Shareable media will be public, taken pictures of products when making a post. Receipts for purchases will be stored in public storage.
 * Persistent or transient data? Transient, data doesn't need to be available across sessions.
 
-![image](https://github.com/user-attachments/assets/ed0c3968-046e-422c-a3ea-f3288c2428bb)
-
 * ✅ Private Preferences: It is good for data that: persists across app sessions, belong only to current device, are small and simple. Key-value structure, persisted across sessions, SharedPreferences, private data that can only be accessed by the app. Good for local preferences or settings for the app!!! (language, dark/light mode, notification settings), autologin (keep signed in)
 ![image](https://github.com/user-attachments/assets/8ba3e02e-beb8-4d65-91be-3e8420fcc43d)
 ![image](https://github.com/user-attachments/assets/168af0b4-d1d1-457f-b8f8-0ecdb3786450)
