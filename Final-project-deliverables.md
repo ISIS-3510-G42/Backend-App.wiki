@@ -67,7 +67,7 @@ Examples of good business questions:
 ## Local storage:
 ![image](https://github.com/user-attachments/assets/d8bfa060-8700-4fa0-aa5e-026ef48d728e)
 
-* How much storage does the app require? The app requires very little storage, as most information is gonna be stored remotely. 
+* How much storage does the app require? The app requires very little storage, as most information is gonna be stored remotely in the backend.
 * Should the data be private? There is no sensitive data (no credit card information, no personal sensitive info). User info is gonna be stored remotely.
 * How reliable should data access need to be? There is no data required on startup, as most is gonna be fetched remotely, thus private local storage is not needed.
 * What kind of data do you need to store? Remote storage -> Database, product pictures, user information. Shareable media will be public, taken pictures of products when making a post. Receipts for purchases will be stored in public storage.
@@ -75,19 +75,19 @@ Examples of good business questions:
 
 ![image](https://github.com/user-attachments/assets/ed0c3968-046e-422c-a3ea-f3288c2428bb)
 
-* Private Preferences: It is good for data that: persists across app sessions, belong only to current device, are small and simple. Key-value structure, persisted across sessions, SharedPreferences, private data that can only be accessed by the app. Good for local preferences or settings for the app!!! (language, dark/light mode, notification settings), autologin (keep signed in)
+* ✅ Private Preferences: It is good for data that: persists across app sessions, belong only to current device, are small and simple. Key-value structure, persisted across sessions, SharedPreferences, private data that can only be accessed by the app. Good for local preferences or settings for the app!!! (language, dark/light mode, notification settings), autologin (keep signed in)
 ![image](https://github.com/user-attachments/assets/8ba3e02e-beb8-4d65-91be-3e8420fcc43d)
 ![image](https://github.com/user-attachments/assets/168af0b4-d1d1-457f-b8f8-0ecdb3786450)
 ![image](https://github.com/user-attachments/assets/ee7498c8-4ad4-4aa8-8120-563f7b60e25b)
 
 
-* Private Database: Room database storage, to persist post JSON or queryable data. Post(name, description, image reference)
+* ✅ Private Database: Room database storage, to persist post JSON or queryable data. Post(name, description, image reference)
 
-* Private App-Specific files: Private unstructured data, can only be accessed by the app. The files are removed when the app is uninstalled. Dedicated location for persisted files and cached data. This is good for storing app specific files alone, like photos.
+* ✅ Private App-Specific files: Private unstructured data, can only be accessed by the app. The files are removed when the app is uninstalled. Dedicated location for persisted files and cached data. This is good for storing app specific files alone, like photos.
 
 ![image](https://github.com/user-attachments/assets/268dd930-d6b3-44e0-a006-d98f30991830)
 
-* Public shared external storage. Not needed for write operations because it's for data that is shareable among apps, or that need to be persisted after the app is uninstalled. It's saved directly to the device's directory. This is like when Instagram saves a posted photo on the device's gallery. The problem is that it can be deleted. BUT I will use it for READ operations, for retrieving images from the device's gallery when making a post.
+* ✅ Public shared external storage. Not needed for write operations because it's for data that is shareable among apps, or that need to be persisted after the app is uninstalled. It's saved directly to the device's directory. This is like when Instagram saves a posted photo on the device's gallery. The problem is that it can be deleted. BUT I will use it for READ operations, for retrieving images from the device's gallery when making a post.
 
 ![image](https://github.com/user-attachments/assets/d9ad52be-7c44-4e09-b9ef-5a2cd627ff9f)
 
@@ -97,26 +97,35 @@ Coordinate local storage + data retrieving and fetching strategies.
 ### Retrieving strategies:
 * Always offline.
 * Offline first. Cache falling back to network: Always retrieve data from cache/localstorage, if there is a miss, then ask for backend services. Cache then network: Cached data is shown first, then updated when network arrives.
-* Online first. Network falling back to cache: The app is provided with backend information, but if network fails, you provide an older cached version. Cached on network response: The data is fetched from network and replicated locally on cache. 
-* Always online. Network only: Data is always requested from the network because it is expensive to keep local storage. This is the strategy used, because it's a marketplace with the possibility of thousands of posts, so it must be stored in the backend services, and this data is always fetched online.
-* Generic fallback. If you want to retrieve something either from cache or network, then provide a generic fallback. 
+* ✅ Online first. Network falling back to cache: The app is provided with backend information, but if network fails, you provide an older cached version. Cached on network response: The data is fetched from network and replicated locally on cache. 
+* ✅ Always online. Network only: Data is always requested from the network because it is expensive to keep local storage. This is the strategy used, because it's a marketplace with the possibility of thousands of posts, so it must be stored in the backend services, and this data is always fetched online.
+* ✅ Generic fallback. If you want to retrieve something either from cache or network, then provide a generic fallback. 
 
 ### Fetching strategies:
-* Pull on user demand: always fetch backend data when user opens a view/functionality. This works for fetching products.
-* Expiration policy: this works for continually fetching chat notifications and price changes every X seconds.
+* ✅ Pull on user demand: always fetch backend data when user opens a view/functionality. This works for fetching products.
+* ✅ Expiration policy: this works for continually fetching chat notifications and price changes every X seconds.
 
 ### Antipatterns / connectivity scenarios:
 Check antipatterns when debugging the app. What happens if the user logs in or posts a product when there is no connectivity??? What happens if an user hits a button multiple times?
 
 ### Eventual connectivity strategies:
-* Shopping cart. Cache, falling back to network.
+* ✅ Shopping cart. Network, falling back to cache.
 ![image](https://github.com/user-attachments/assets/47042cfc-b4f4-4f1f-beb4-8c71dacf3e7e)
-* Connection checks and banners on every screen. Don't leave a white page or blank space if there is no connection. Mostrar "gatico sin conexion". Red banner when connection is lost. Green banner when connection is restored.
-* Cache for last 10 products when there's no internet. 
-* onSaveInstanceState() used for saving transient information like the text in an EditText widget.
-* Low battery scenarios:
+* ✅ Connection checks and banners on every screen. Don't leave a white page or blank space if there is no connection. Mostrar "gatico sin conexion". Red banner when connection is lost. Green banner when connection is restored.
+* ✅ Cache for last 10 products when there's no internet. 
+* ✅ onSaveInstanceState() used for saving transient information like the text in an EditText widget.
+* ✅ Low battery scenarios:
 ![image](https://github.com/user-attachments/assets/8fda0750-f789-4739-8b6f-04692db548ae)
 ![image](https://github.com/user-attachments/assets/212cf562-78cd-4b74-a4e8-a9e806235863)
+
+### Caching strategies:
+* LRU for fetching products!!! Instead of loading ALL products, just fetch some of them and show the last recently used, remove the rest.
+![image](https://github.com/user-attachments/assets/b588c647-d079-4e45-b2cd-89f4c4485a7a)
+* Use glide for showing images accorrding to URL 
+![image](https://github.com/user-attachments/assets/f4da2d7e-aa50-4bea-b79c-1405c80ac652)
+
+
+
 
 
 # App design:
