@@ -122,12 +122,16 @@ Check antipatterns when debugging the app. What happens if the user logs in or p
 * Use glide for showing images accorrding to URL 
 ![image](https://github.com/user-attachments/assets/f4da2d7e-aa50-4bea-b79c-1405c80ac652)
 
-
-
+## Multithreading strategies:
+* ANR: if the response time is larger than 5 seconds.
+* Causes: IO access to remote source, complex computation, overdrawing, excessive GC.
+* Strategy: avoid blocking the main thread.
+* Solutions: caching, remote delegation, GUI optimization, memory management, multithreading, suspend functions, futures, isolates, streams.
+* KOTLIN works with coroutines and suspend functions.
 
 
 # App design:
-* home view -> product view -> chat -> buy
+* home view -> product view -&*> chat -> buy
 * catalogue view -> product view -> chat -> buy
 * shopping cart -> product view, chat
 * message -> chat
